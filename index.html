@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shazain Mobiles</title>
+<meta name="description" content="New phones, used phones and mobile accessories at Shazain Mobiles, Multan Mall Plaza, Multan. Prices listed. Order on WhatsApp.">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta property="og:title" content="Shazain Mobiles, Multan">
+<meta property="og:description" content="New and used phones and accessories at Multan Mall Plaza. Prices listed, order on WhatsApp.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ui.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="shell" id="top">
+
+  <!-- Sidebar (desktop) -->
+  <aside class="side" aria-label="Shop menu">
+    <a class="logo" href="#top"><span class="o">Shazain</span>Mobiles</a>
+    <nav class="side-nav" aria-label="Categories">
+      <button class="ni" data-tab="all"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>All products</button>
+      <button class="ni" data-tab="new"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>New phones</button>
+      <button class="ni" data-tab="used"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M9 11.5l2 2 4-4"/></svg>Used phones</button>
+      <button class="ni" data-tab="acc"><svg viewBox="0 0 24 24"><path d="M8 8V4M16 8V4"/><rect x="5" y="8" width="14" height="8" rx="3"/><path d="M12 16v5"/></svg>Accessories</button>
+      <button class="ni" data-tab="fav"><svg viewBox="0 0 24 24"><path d="M12 20.5l-1.3-1.2C6 15.1 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9 2.7 0 4.8 2.1 4.8 4.8 0 3.3-3 6-7.7 10.2L12 20.5z"/></svg>Favourites</button>
+    </nav>
+    <hr>
+    <p class="side-h">Quick actions</p>
+    <a class="qa" data-ask="request" href="#" target="_blank" rel="noopener"><span>+</span>Request a phone</a>
+    <a class="qa" data-ask="price" href="#" target="_blank" rel="noopener"><span>+</span>Ask today's price</a>
+    <a class="qa" href="#visit"><span>+</span>Shop location</a>
+    <hr>
+    <a class="sf" data-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.3"/></svg>Help on WhatsApp</a>
+    <a class="sf o" id="callLink" href="#"><svg viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>Call the shop</a>
+  </aside>
+
+  <div class="main">
+    <!-- Top bar -->
+    <header class="top">
+      <a class="logo mlogo" href="#top"><span class="o">Shazain</span>Mobiles</a>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="q" type="search" placeholder="Search phones, brands, accessories…" autocomplete="off" aria-label="Search">
+      </label>
+      <label class="filter" title="Filter by brand">
+        <span class="cnt" id="fCount">0</span>
+        <select id="brand" aria-label="Filter by brand"><option value="">Filter</option></select>
+      </label>
+      <button class="favbtn" id="favBtn" aria-label="Favourites">
+        <svg viewBox="0 0 24 24"><path d="M12 20.5l-1.3-1.2C6 15.1 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9 2.7 0 4.8 2.1 4.8 4.8 0 3.3-3 6-7.7 10.2L12 20.5z"/></svg>
+        <span class="ft">Saved</span><span class="badge" id="favCount">0</span>
+      </button>
+      <a class="hello" data-wa href="#" target="_blank" rel="noopener">
+        <span class="av"><span class="ic-wrap"></span></span>
+        <span class="hello-t"><b>Chat on WhatsApp</b><small data-shop="phone">+92 317 6642366</small></span>
+      </a>
+    </header>
+
+    <!-- Title + category switch -->
+    <div class="head">
+      <h1><span class="o">Find</span> Your Next Phone</h1>
+      <div class="head-r">
+        <div class="seg" id="tabs" role="tablist">
+          <button role="tab" data-tab="all">All</button>
+          <button role="tab" data-tab="new"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/></svg>New</button>
+          <button role="tab" data-tab="used"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10 12l1.6 1.6L14.5 10.5"/></svg>Used</button>
+          <button role="tab" data-tab="acc"><svg viewBox="0 0 24 24"><path d="M9 7V4M15 7V4"/><rect x="6" y="7" width="12" height="8" rx="3"/><path d="M12 15v5"/></svg>Accessories</button>
+        </div>
+        <div class="bchips" id="bchips" aria-label="Brands"></div>
+        <label class="sort">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
+          <select id="sort" aria-label="Sort">
+            <option value="new">Sort: Newest</option>
+            <option value="low">Price: Low to high</option>
+            <option value="high">Price: High to low</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <!-- Promo grid (shown on the All view) -->
+    <section class="bento" id="bento" aria-label="Highlights"></section>
+
+    <!-- Product shelves -->
+    <div id="list" class="list"><p class="empty">Loading phones…</p></div>
+
+    <section class="how" aria-labelledby="howH">
+      <h2 id="howH"><span class="o">How</span> buying works</h2>
+      <ol class="steps">
+        <li class="c-mint"><i>1</i><b>Choose</b><span>Browse new phones, used phones or accessories. Tap any item for full details and photos.</span></li>
+        <li class="c-yel"><i>2</i><b>Tap Buy on WhatsApp</b><span>WhatsApp opens with the item's name, specs, price and code already written. Just press send.</span></li>
+        <li class="c-lav"><i>3</i><b>We confirm</b><span>We reply with stock and final price. Check the phone at the shop and take it home.</span></li>
+      </ol>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visitH">
+      <div class="visit-card">
+        <h2 id="visitH"><span class="o">Visit</span> the shop</h2>
+        <dl class="facts">
+          <div><dt>Address</dt><dd data-shop="address">Multan Mall Plaza, Multan</dd></div>
+          <div id="hoursRow" hidden><dt>Open</dt><dd data-shop="hours"></dd></div>
+          <div><dt>WhatsApp / call</dt><dd><a data-wa href="#" target="_blank" rel="noopener" data-shop="phone">+92 317 6642366</a></dd></div>
+        </dl>
+        <div class="visit-btns">
+          <a class="btn btn-wa" data-wa href="#" target="_blank" rel="noopener"><span class="ic-wrap"></span>Message on WhatsApp</a>
+          <a class="btn btn-white" id="dirLink" href="#" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+      <div class="map">
+        <a class="map-fallback" id="mapFallback" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+        <iframe id="map" title="Shop location on map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span class="logo small-logo"><span class="o">Shazain</span>Mobiles</span>
+      <p><span data-shop="address">Multan Mall Plaza, Multan</span> · <a data-wa href="#" target="_blank" rel="noopener" data-shop="phone">+92 317 6642366</a></p>
+      <p class="small">Prices can change. Please confirm on WhatsApp before visiting. © <span id="yr"></span> Shazain Mobiles</p>
+    </footer>
+  </div>
+</div>
+
+<nav class="mnav" aria-label="Quick menu">
+  <button data-tab="all"><svg viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg>Home</button>
+  <button data-tab="new"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg>New</button>
+  <a class="mwa" data-wa href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span class="mwa-c"><span class="ic-wrap"></span></span>Chat</a>
+  <button data-tab="used"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10 12l1.6 1.6L14.5 10.5"/></svg>Used</button>
+  <button data-tab="acc"><svg viewBox="0 0 24 24"><path d="M9 7V4M15 7V4"/><rect x="6" y="7" width="12" height="8" rx="3"/><path d="M12 15v5"/></svg>Accessories</button>
+</nav>
+
+<a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span class="ic-wrap"></span></a>
+
+<dialog id="pd" aria-label="Item details"><div class="pd" id="pdBody"></div></dialog>
+
+<script src="assets/common.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
