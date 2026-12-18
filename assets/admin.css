@@ -218,3 +218,5 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
   .top .logo{overflow:hidden}
   .status{grid-column:1/-1;grid-row:2;justify-self:start}
 }
+/* buttons never let text spill out */
+.btn{white-space:normal;text-align:center;line-height:1.2}
