@@ -1,0 +1,134 @@
+{
+  "shop": {
+    "name": "Shazain Mobiles",
+    "whatsapp": "923176642366",
+    "phone": "+92 317 6642366",
+    "address": "Multan Mall Plaza, Multan",
+    "mapLink": "",
+    "hours": "",
+    "notice": ""
+  },
+  "nextCode": 1014,
+  "items": [
+    {
+      "id": "s1", "code": "SM-1001", "cat": "new", "sample": true,
+      "brand": "Samsung", "name": "Galaxy A56 5G",
+      "price": 124999, "oldPrice": 0,
+      "storage": "12GB / 256GB", "color": "Awesome Graphite", "pta": "approved",
+      "warranty": "1 year official warranty",
+      "short": "Sealed box, official Samsung Pakistan stock.",
+      "desc": "6.7 inch AMOLED screen, 50MP main camera, 5000mAh battery with 45W charging.\nComes sealed with charger cable and warranty card.",
+      "images": [], "status": "available", "added": "2026-11-20"
+    },
+    {
+      "id": "s2", "code": "SM-1002", "cat": "new", "sample": true,
+      "brand": "Xiaomi", "name": "Redmi Note 14 Pro",
+      "price": 79999, "oldPrice": 84999,
+      "storage": "8GB / 256GB", "color": "Midnight Black", "pta": "approved",
+      "warranty": "1 year official warranty",
+      "short": "200MP camera, curved AMOLED, 45W fast charging.",
+      "desc": "Brand new, box packed. Official warranty.\nBox includes phone, charger, cable, case.",
+      "images": [], "status": "available", "added": "2026-11-18"
+    },
+    {
+      "id": "s3", "code": "SM-1003", "cat": "new", "sample": true,
+      "brand": "vivo", "name": "Y29",
+      "price": 52999, "oldPrice": 0,
+      "storage": "8GB / 256GB", "color": "Glacier Blue", "pta": "approved",
+      "warranty": "1 year official warranty",
+      "short": "Big 6000mAh battery, good for all-day use.",
+      "desc": "Box packed with official warranty.",
+      "images": [], "status": "available", "added": "2026-11-15"
+    },
+    {
+      "id": "s4", "code": "SM-1004", "cat": "new", "sample": true,
+      "brand": "Infinix", "name": "Hot 50",
+      "price": 39999, "oldPrice": 0,
+      "storage": "8GB / 128GB", "color": "Sage Green", "pta": "approved",
+      "warranty": "1 year official warranty",
+      "short": "Budget pick with 120Hz screen.",
+      "desc": "Box packed. Good choice for students and first phones.",
+      "images": [], "status": "available", "added": "2026-11-10"
+    },
+    {
+      "id": "s5", "code": "SM-1005", "cat": "used", "sample": true,
+      "brand": "Apple", "name": "iPhone 15 Pro Max",
+      "price": 289000, "oldPrice": 0,
+      "storage": "256GB", "color": "Natural Titanium", "pta": "non-pta",
+      "condition": "10/10", "battery": "89%", "box": "Box and cable",
+      "short": "Like new, no scratches. Battery 89%.",
+      "desc": "Used for 8 months. Never opened or repaired.\nFace ID and True Tone working.",
+      "images": [], "status": "available", "added": "2026-11-21"
+    },
+    {
+      "id": "s6", "code": "SM-1006", "cat": "used", "sample": true,
+      "brand": "Apple", "name": "iPhone 13",
+      "price": 139000, "oldPrice": 0,
+      "storage": "128GB", "color": "Midnight", "pta": "approved",
+      "condition": "9/10", "battery": "84%", "box": "Phone only",
+      "short": "PTA approved, minor marks on the frame.",
+      "desc": "Small marks on the side frame, screen is clean.\nAll functions working, original screen and battery.",
+      "images": [], "status": "available", "added": "2026-11-19"
+    },
+    {
+      "id": "s7", "code": "SM-1007", "cat": "used", "sample": true,
+      "brand": "Samsung", "name": "Galaxy S23 Ultra",
+      "price": 179000, "oldPrice": 0,
+      "storage": "12GB / 256GB", "color": "Phantom Black", "pta": "approved",
+      "condition": "9/10", "battery": "", "box": "Box and charger",
+      "short": "S Pen included. Small dot on the screen corner.",
+      "desc": "Single-hand use. S Pen working. Complete box with charger.",
+      "images": [], "status": "sold", "added": "2026-11-12"
+    },
+    {
+      "id": "s8", "code": "SM-1008", "cat": "used", "sample": true,
+      "brand": "Google", "name": "Pixel 7 Pro",
+      "price": 64000, "oldPrice": 0,
+      "storage": "12GB / 128GB", "color": "Hazel", "pta": "non-pta",
+      "condition": "9/10", "battery": "", "box": "Phone only",
+      "short": "Excellent camera, screen and body clean.",
+      "desc": "Non-PTA, works on Wi-Fi. Camera and fingerprint working perfectly.",
+      "images": [], "status": "available", "added": "2026-11-08"
+    },
+    {
+      "id": "s9", "code": "SM-1009", "cat": "acc", "sample": true,
+      "brand": "Anker", "name": "20W USB-C Fast Charger",
+      "price": 3500, "oldPrice": 0, "accType": "charger",
+      "short": "Fast charging for iPhone and Android.",
+      "desc": "Original Anker adapter. Cable sold separately.",
+      "images": [], "status": "available", "added": "2026-11-20"
+    },
+    {
+      "id": "s10", "code": "SM-1010", "cat": "acc", "sample": true,
+      "brand": "Baseus", "name": "Power Bank 10000mAh",
+      "price": 5200, "oldPrice": 5800, "accType": "powerbank",
+      "short": "Slim, 22.5W fast charging, two outputs.",
+      "desc": "Charges most phones about two times.",
+      "images": [], "status": "available", "added": "2026-11-17"
+    },
+    {
+      "id": "s11", "code": "SM-1011", "cat": "acc", "sample": true,
+      "brand": "Xiaomi", "name": "Redmi Buds 6 Active",
+      "price": 4999, "oldPrice": 0, "accType": "earbuds",
+      "short": "Wireless earbuds with long battery life.",
+      "desc": "Bluetooth 5.4. Up to 30 hours with the case.",
+      "images": [], "status": "available", "added": "2026-11-14"
+    },
+    {
+      "id": "s12", "code": "SM-1012", "cat": "acc", "sample": true,
+      "brand": "Various", "name": "Back Covers, All Models",
+      "price": 800, "oldPrice": 0, "accType": "case",
+      "short": "Silicone, clear and rugged covers. Ask for your model.",
+      "desc": "Covers for iPhone, Samsung, Xiaomi, vivo, OPPO, Infinix and Tecno.\nPrice starts from Rs 800.",
+      "images": [], "status": "available", "added": "2026-11-11"
+    },
+    {
+      "id": "s13", "code": "SM-1013", "cat": "acc", "sample": true,
+      "brand": "Various", "name": "Tempered Glass Protector",
+      "price": 500, "oldPrice": 0, "accType": "glass",
+      "short": "Full glue and privacy glass for most models.",
+      "desc": "Ask on WhatsApp for your exact model.",
+      "images": [], "status": "available", "added": "2026-11-09"
+    }
+  ]
+}
