@@ -135,7 +135,7 @@
       const seg = location.pathname.split('/').filter(Boolean)[0];
       $('#sOwner').value = cfg?.owner || owner;
       $('#sRepo').value = cfg?.repo || (seg && !seg.endsWith('.html') ? seg : owner + '.github.io');
-    } else if (cfg) { $('#sOwner').value = cfg.owner || ''; $('#sRepo').value = cfg.repo || ''; }
+    } else { $('#sOwner').value = cfg?.owner || 'shazainmobile'; $('#sRepo').value = cfg?.repo || 'shazain-mobiles'; }
   }
 
   async function startApp() {
