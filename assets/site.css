@@ -351,3 +351,7 @@ dialog::backdrop{background:rgba(40,80,55,.45)}
   .mwa-c .ic{width:24px;height:24px}
 }
 @media(max-width:350px){.mnav .mwa{font-size:10px}.mwa-c{width:46px;height:46px}}
+
+/* fewer than 3 items: promo cards only */
+.bento.lean .col.l,.bento.lean .col.r{grid-template-rows:188px 188px}
+@media(max-width:900px){.bento.lean .col.l,.bento.lean .col.r{grid-template-rows:auto}}

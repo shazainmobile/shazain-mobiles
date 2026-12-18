@@ -150,6 +150,25 @@
     const picks = [...new Set([...phones, ...withImg])].slice(0, 3);
     const save = Math.max(0, ...live.map(i => (i.oldPrice || 0) - (i.price || 0)));
     const n = c => avail(c).length;
+    const full = picks.length >= 3;
+    el.classList.toggle('lean', !full);
+    if (!full) {
+      el.innerHTML = `
+      <div class="col l">
+        <div class="promo p-mint">${ART.mintL}${ART.mintR}
+          <h2>${save > 0 ? 'Save up to ' + money(save) : 'New &amp; used phones'}</h2>
+          ${save > 0 ? '<button class="pill" data-offers>See offers</button>' : '<a class="pill" data-wa-hi href="#" target="_blank" rel="noopener">Ask on WhatsApp</a>'}
+        </div>
+        <button class="promo p-yel" data-go="used">${GO}${ART.yel}<h2>Used Phones</h2><p>Checked, with PTA status</p></button>
+      </div>
+      <div class="col r">
+        <button class="promo p-lav" data-go="new">${GO}${ART.lav}<h2>New Phones</h2><p>Box packed, latest models</p></button>
+        <button class="promo p-pink" data-go="acc">${GO}${ART.pink}<h2>Accessories</h2><p>Chargers, covers, earbuds</p></button>
+      </div>`;
+      const hi = el.querySelector('[data-wa-hi]');
+      if (hi) hi.href = waLink(store.shop, 'Assalam o Alaikum ' + (store.shop.name || '') + ', which phones do you have available?');
+      return;
+    }
     el.innerHTML = `
       <div class="col l">
         <div class="promo p-mint">${ART.mintL}${ART.mintR}
