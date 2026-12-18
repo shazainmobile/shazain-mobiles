@@ -336,6 +336,30 @@
   }
   window.addEventListener('hashchange', route);
 
+  /* PTA tax & status check (official WEBOC + PTA SMS 8484) */
+  const imeiIn = $('#imei'), ptaMsg = $('#ptaMsg'), smsBtn = $('#smsBtn');
+  const cleanImei = () => imeiIn.value.replace(/\D/g, '');
+  const luhn = d => { let s = 0; for (let i = 0; i < d.length; i++) { let n = +d[d.length - 1 - i]; if (i % 2) { n *= 2; if (n > 9) n -= 9; } s += n; } return s % 10 === 0; };
+  const say = (t, c) => { ptaMsg.textContent = t; ptaMsg.className = 'pta-msg' + (c ? ' ' + c : ''); };
+  imeiIn.addEventListener('input', () => {
+    const d = cleanImei().slice(0, 15);
+    if (imeiIn.value !== d) imeiIn.value = d;
+    smsBtn.href = 'sms:8484' + (d ? '?body=' + d : '');
+    if (!d) say('');
+    else if (d.length < 15) say(d.length + ' of 15 digits');
+    else say(luhn(d) ? 'Looks right. Now tap a button below.' : 'Please check the number, one digit may be wrong.', luhn(d) ? 'ok' : 'bad');
+  });
+  $('#webocBtn').addEventListener('click', e => {
+    const d = cleanImei();
+    if (d.length !== 15) { e.preventDefault(); say('Please type the full 15-digit IMEI first (dial *#06# to see it).', 'bad'); imeiIn.focus(); return; }
+    try { navigator.clipboard.writeText(d).catch(() => {}); } catch (err) { /* clipboard not allowed */ }
+    say('IMEI copied. On WEBOC, paste it in the box and tap Search.', 'ok');
+  });
+  smsBtn.addEventListener('click', e => {
+    if (cleanImei().length !== 15) { e.preventDefault(); say('Please type the full 15-digit IMEI first (dial *#06# to see it).', 'bad'); imeiIn.focus(); }
+  });
+  $('#ptaForm').addEventListener('submit', e => { e.preventDefault(); $('#webocBtn').click(); });
+
   async function load() {
     try {
       const r = await fetch('data/store.json?v=' + Date.now(), { cache: 'no-store' });
