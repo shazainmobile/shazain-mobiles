@@ -13,8 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/ui.css?v=20261218">
-<link rel="stylesheet" href="assets/site.css?v=20261218">
+<link rel="stylesheet" href="assets/ui.css?v=20261218c">
+<link rel="stylesheet" href="assets/site.css?v=20261218c">
 </head>
 <body>
 <div class="shell" id="top">
@@ -33,6 +33,7 @@
     <p class="side-h">Quick actions</p>
     <a class="qa" data-ask="request" href="#" target="_blank" rel="noopener"><span>+</span>Request a phone</a>
     <a class="qa" data-ask="price" href="#" target="_blank" rel="noopener"><span>+</span>Ask today's price</a>
+    <a class="qa" href="#pta"><span>+</span>Check PTA tax</a>
     <a class="qa" href="#visit"><span>+</span>Shop location</a>
     <hr>
     <a class="sf" data-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.2v.3"/></svg>Help on WhatsApp</a>
@@ -89,6 +90,28 @@
     <!-- Product shelves -->
     <div id="list" class="list"><p class="empty">Loading phones…</p></div>
 
+    <section class="pta" id="pta" aria-labelledby="ptaH">
+      <div class="pta-card">
+        <div class="pta-text">
+          <h2 id="ptaH"><span class="o">Check</span> PTA tax &amp; status</h2>
+          <p>Check any phone on the government's own websites before you buy. Dial <b>*#06#</b> on the phone to see its IMEI number.</p>
+          <ol class="pta-steps">
+            <li>Type the 15-digit IMEI below.</li>
+            <li>Tap <b>Check tax on WEBOC</b>. The IMEI is copied for you.</li>
+            <li>On WEBOC, paste it in the box and tap <b>Search</b>.</li>
+          </ol>
+        </div>
+        <form class="pta-form" id="ptaForm" novalidate>
+          <label for="imei">IMEI number</label>
+          <input id="imei" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="e.g. 356789012345678">
+          <p class="pta-msg" id="ptaMsg" role="status"></p>
+          <a class="btn btn-o" id="webocBtn" href="https://www.weboc.gov.pk/Shared/MobileDeviceDutyInformation.aspx" target="_blank" rel="noopener">Check tax on WEBOC</a>
+          <a class="btn btn-white" id="smsBtn" href="sms:8484">Check PTA status (SMS 8484)</a>
+          <p class="pta-note">WEBOC is Pakistan Customs' official site and shows the official duty for that IMEI. SMS 8484 is PTA's own service and tells you if the phone is registered.</p>
+        </form>
+      </div>
+    </section>
+
     <section class="how" aria-labelledby="howH">
       <h2 id="howH"><span class="o">How</span> buying works</h2>
       <ol class="steps">
@@ -137,7 +160,7 @@
 
 <dialog id="pd" aria-label="Item details"><div class="pd" id="pdBody"></div></dialog>
 
-<script src="assets/common.js?v=20261218"></script>
-<script src="assets/site.js?v=20261218"></script>
+<script src="assets/common.js?v=20261218c"></script>
+<script src="assets/site.js?v=20261218c"></script>
 </body>
 </html>
