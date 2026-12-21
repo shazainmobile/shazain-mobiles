@@ -8,8 +8,29 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1037,
+  "nextCode": 1038,
   "items": [
+    {
+      "id": "mxxjak7i1dvt",
+      "code": "SM-1037",
+      "cat": "new",
+      "brand": "Apple",
+      "name": "18 pro max",
+      "price": 430000,
+      "oldPrice": 0,
+      "short": "NON ACTIVE BOX PACK Esim+PhysicalSim",
+      "desc": "",
+      "images": [
+        "images/item-mxxj8j4opss.jpg",
+        "images/item-mxxj8qdsygz.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "256GB",
+      "color": "Burgandy",
+      "pta": "non-pta",
+      "warranty": "No warranty"
+    },
     {
       "id": "mxxizbb6soen",
       "code": "SM-1036",
