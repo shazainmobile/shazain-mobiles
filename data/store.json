@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1022,
+  "nextCode": 1023,
   "items": [
+    {
+      "id": "mxxh08zh36r0",
+      "code": "SM-1022",
+      "cat": "used",
+      "brand": "Google",
+      "name": "9PRO XL",
+      "price": 200000,
+      "oldPrice": 0,
+      "short": "10/10",
+      "desc": "Not open Orignal pta approve",
+      "images": [
+        "images/item-mxxgwchqzq2.jpg",
+        "images/item-mxxgwp4lwzc.jpg",
+        "images/item-mxxgwuy6bzh.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "16/512",
+      "color": "White&Hazel",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "95",
+      "box": "Phone only"
+    },
     {
       "id": "mxxgpm9n0m2a",
       "code": "SM-1021",
