@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1032,
+  "nextCode": 1033,
   "items": [
+    {
+      "id": "mxxi86ppr4zb",
+      "code": "SM-1032",
+      "cat": "used",
+      "brand": "vivo",
+      "name": "Y03T",
+      "price": 22000,
+      "oldPrice": 0,
+      "short": "Only phone All ok",
+      "desc": "",
+      "images": [
+        "images/vivo-y03t-mxxi7l97v3e.jpg",
+        "images/vivo-y03t-mxxi7q1adfk.jpg",
+        "images/vivo-y03t-mxxi83v3zwn.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "4GB / 64GB",
+      "color": "Green",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone and charger"
+    },
     {
       "id": "mxxi4wkagm76",
       "code": "SM-1031",
