@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1016,
+  "nextCode": 1017,
   "items": [
+    {
+      "id": "mxxfpzwpd8ax",
+      "code": "SM-1016",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "S24ULTRA  CPID TEX PID",
+      "price": 190000,
+      "oldPrice": 0,
+      "short": "CPID PTA APPROVE TEX PAID",
+      "desc": "",
+      "images": [
+        "images/item-mxxfgcttnz8.jpg",
+        "images/item-mxxfgnq6o5v.jpg",
+        "images/item-mxxfhejk6w5.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "12GB / 256GB",
+      "color": "SPACIAL ADDITION",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "100",
+      "box": "Complete box"
+    },
     {
       "id": "mxxfeyp23l04",
       "code": "SM-1015",
