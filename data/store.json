@@ -8,8 +8,34 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1021,
+  "nextCode": 1022,
   "items": [
+    {
+      "id": "mxxgpm9n0m2a",
+      "code": "SM-1021",
+      "cat": "used",
+      "brand": "Infinix",
+      "name": "NOTE 60 PRO",
+      "price": 105000,
+      "oldPrice": 0,
+      "short": "BOX PACK CONDITION",
+      "desc": "Charger Cover wireless not use",
+      "images": [
+        "images/item-mxxglynb3q6.jpg",
+        "images/item-mxxgm36ptbk.jpg",
+        "images/item-mxxgmdngtwn.jpg",
+        "images/item-mxxgn324tqc.jpg",
+        "images/item-mxxgnf56t1l.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 256GB",
+      "color": "Titanium",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "100",
+      "box": "Complete box"
+    },
     {
       "id": "mxxgktxctg19",
       "code": "SM-1020",
