@@ -8,8 +8,34 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1024,
+  "nextCode": 1025,
   "items": [
+    {
+      "id": "mxxh8iiytx76",
+      "code": "SM-1024",
+      "cat": "used",
+      "brand": "Google",
+      "name": "9",
+      "price": 135000,
+      "oldPrice": 0,
+      "short": "ORIGNAL PTA 10/10",
+      "desc": "Only mobiles",
+      "images": [
+        "images/item-mxxh61kwduf.jpg",
+        "images/item-mxxh6eyt5e5.jpg",
+        "images/item-mxxh6l4nk2l.jpg",
+        "images/item-mxxh6pyoln7.jpg",
+        "images/item-mxxh6xyhfhv.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "12GB/128GB",
+      "color": "ALL",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "100",
+      "box": "Phone only"
+    },
     {
       "id": "mxxh3zp18vmu",
       "code": "SM-1023",
