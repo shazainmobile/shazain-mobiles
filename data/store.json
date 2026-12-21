@@ -8,8 +8,34 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1029,
+  "nextCode": 1030,
   "items": [
+    {
+      "id": "mxxhx9n398tu",
+      "code": "SM-1029",
+      "cat": "used",
+      "brand": "Google",
+      "name": "7A",
+      "price": 55000,
+      "oldPrice": 0,
+      "short": "ORIGNAL PTA",
+      "desc": "All ok",
+      "images": [
+        "images/item-mxxhv7b3fcf.jpg",
+        "images/item-mxxhvefhh5f.jpg",
+        "images/item-mxxhvnvdm5r.jpg",
+        "images/item-mxxhvun3bwa.jpg",
+        "images/item-mxxhw6rqfcp.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 128GB",
+      "color": "Blue&Black",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "mxxhupg9b7sd",
       "code": "SM-1028",
