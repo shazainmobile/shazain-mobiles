@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1030,
+  "nextCode": 1031,
   "items": [
+    {
+      "id": "mxxi1j172aun",
+      "code": "SM-1030",
+      "cat": "used",
+      "brand": "vivo",
+      "name": "Y31D",
+      "price": 65000,
+      "oldPrice": 0,
+      "short": "Condition like zero In warranty 10 monts",
+      "desc": "",
+      "images": [
+        "images/item-mxxhz5hbvku.jpg",
+        "images/item-mxxhz9hp4at.jpg",
+        "images/item-mxxhzie7rgd.jpg",
+        "images/item-mxxhzv99670.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 256GB",
+      "color": "Black",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Box and charger"
+    },
     {
       "id": "mxxhx9n398tu",
       "code": "SM-1029",
