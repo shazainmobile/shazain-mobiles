@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1033,
+  "nextCode": 1034,
   "items": [
+    {
+      "id": "mxxibsaix9zx",
+      "code": "SM-1033",
+      "cat": "used",
+      "brand": "OPPO",
+      "name": "A6c",
+      "price": 35000,
+      "oldPrice": 0,
+      "short": "BOX OPEN CONDITION",
+      "desc": "",
+      "images": [
+        "images/item-mxxi94d9yox.jpg",
+        "images/item-mxxi9eisyyt.jpg",
+        "images/item-mxxia6xucmy.jpg",
+        "images/item-mxxiai82iix.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "4GB / 64GB",
+      "color": "STONE BROWN",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Box and charger"
+    },
     {
       "id": "mxxi86ppr4zb",
       "code": "SM-1032",
