@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1027,
+  "nextCode": 1028,
   "items": [
+    {
+      "id": "mxxhrna92ucd",
+      "code": "SM-1027",
+      "cat": "used",
+      "brand": "Google",
+      "name": "PIXEL 8",
+      "price": 70000,
+      "oldPrice": 0,
+      "short": "Only phone",
+      "desc": "NOT OPEN ORIGNAL PTA APPOVE",
+      "images": [
+        "images/item-mxxho0kdaa4.jpg",
+        "images/item-mxxhocnqsld.jpg",
+        "images/item-mxxhohpjl76.jpg",
+        "images/item-mxxhozyjvfd.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 128GB",
+      "color": "Gold &Black",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "mxxhioyl20hi",
       "code": "SM-1026",
