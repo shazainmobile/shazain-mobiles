@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1031,
+  "nextCode": 1032,
   "items": [
+    {
+      "id": "mxxi4wkagm76",
+      "code": "SM-1031",
+      "cat": "used",
+      "brand": "vivo",
+      "name": "Y22",
+      "price": 35000,
+      "oldPrice": 0,
+      "short": "NOT OPEN ALL OK",
+      "desc": "",
+      "images": [
+        "images/item-mxxi28rcguo.jpg",
+        "images/item-mxxi2dacs13.jpg",
+        "images/item-mxxi2ikms5t.jpg",
+        "images/item-mxxi2zwdnb1.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "4GB / 128GB",
+      "color": "Blue",
+      "pta": "approved",
+      "condition": "9.5/10",
+      "battery": "",
+      "box": "Box and charger"
+    },
     {
       "id": "mxxi1j172aun",
       "code": "SM-1030",
