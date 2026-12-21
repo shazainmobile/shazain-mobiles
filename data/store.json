@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1017,
+  "nextCode": 1018,
   "items": [
+    {
+      "id": "mxxg2frqhofk",
+      "code": "SM-1017",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "S22ULTRA",
+      "price": 95000,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "S22ultra 12/256 Esim + physical sim \nPta approve miner dot",
+      "images": [
+        "images/item-mxxfyyx9pdl.jpg",
+        "images/item-mxxfzgpo9vo.jpg",
+        "images/item-mxxfznp01jk.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "12GB / 256GB",
+      "color": "Burgandy",
+      "pta": "approved",
+      "condition": "9/10",
+      "battery": "95",
+      "box": "Phone only"
+    },
     {
       "id": "mxxfpzwpd8ax",
       "code": "SM-1016",
