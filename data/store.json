@@ -8,8 +8,31 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1019,
+  "nextCode": 1020,
   "items": [
+    {
+      "id": "mxxgh1q4zzvk",
+      "code": "SM-1019",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "A07",
+      "price": 29000,
+      "oldPrice": 0,
+      "short": "In warranty",
+      "desc": "Not open",
+      "images": [
+        "images/item-mxxgfufds05.jpg",
+        "images/item-mxxgg4cr8ld.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "4GB / 64GB",
+      "color": "Green",
+      "pta": "approved",
+      "condition": "9.5/10",
+      "battery": "100",
+      "box": "Complete box"
+    },
     {
       "id": "mxxg6a5bmpe5",
       "code": "SM-1018",
