@@ -8,6 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1014,
-  "items": []
+  "nextCode": 1015,
+  "items": [
+    {
+      "id": "mxxf8rpccieq",
+      "code": "SM-1014",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "S25 ULTRA PTA APPROVE",
+      "price": 290000,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mxxf5pwxx8b.jpg",
+        "images/item-mxxf396v7we.jpg",
+        "images/item-mxxf3tnie4c.jpg",
+        "images/item-mxxf548fhyd.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "12GB / 512GB",
+      "color": "Titanium grey",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "100",
+      "box": "Complete box"
+    }
+  ]
 }
