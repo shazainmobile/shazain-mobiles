@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1020,
+  "nextCode": 1021,
   "items": [
+    {
+      "id": "mxxgktxctg19",
+      "code": "SM-1020",
+      "cat": "used",
+      "brand": "Infinix",
+      "name": "Zero Flip",
+      "price": 85000,
+      "oldPrice": 0,
+      "short": "Not Open All ok",
+      "desc": "",
+      "images": [
+        "images/item-mxxghs82d9d.jpg",
+        "images/item-mxxgiauya6j.jpg",
+        "images/item-mxxgikp2ivv.jpg",
+        "images/item-mxxgixw37ej.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB/512GB",
+      "color": "PINK",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "100",
+      "box": "Phone only"
+    },
     {
       "id": "mxxgh1q4zzvk",
       "code": "SM-1019",
