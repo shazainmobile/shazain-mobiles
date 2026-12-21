@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1025,
+  "nextCode": 1026,
   "items": [
+    {
+      "id": "mxxheknigajv",
+      "code": "SM-1025",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "S24",
+      "price": 155000,
+      "oldPrice": 0,
+      "short": "Only mobile like new",
+      "desc": "PTA APPROVE ALL OK",
+      "images": [
+        "images/item-mxxhajuhn6c.jpg",
+        "images/item-mxxhaphcg44.jpg",
+        "images/item-mxxhattwpzv.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 256GB",
+      "color": "Yellow&black",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "mxxh8iiytx76",
       "code": "SM-1024",
