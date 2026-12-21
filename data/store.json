@@ -8,8 +8,34 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1028,
+  "nextCode": 1029,
   "items": [
+    {
+      "id": "mxxhupg9b7sd",
+      "code": "SM-1028",
+      "cat": "used",
+      "brand": "Google",
+      "name": "PIXEL 8A",
+      "price": 65000,
+      "oldPrice": 0,
+      "short": "Orignal pta approve",
+      "desc": "Not open",
+      "images": [
+        "images/item-mxxhscbm0xg.jpg",
+        "images/item-mxxhsgxbf6l.jpg",
+        "images/item-mxxhsm3sxtb.jpg",
+        "images/item-mxxht1cdgy9.jpg",
+        "images/item-mxxht6wlqqz.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 128GB",
+      "color": "Blue&Green",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "mxxhrna92ucd",
       "code": "SM-1027",
