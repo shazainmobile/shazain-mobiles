@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1034,
+  "nextCode": 1035,
   "items": [
+    {
+      "id": "mxxietpkw0gr",
+      "code": "SM-1034",
+      "cat": "used",
+      "brand": "OPPO",
+      "name": "A5x",
+      "price": 30000,
+      "oldPrice": 0,
+      "short": "NOT OPEN ALL OKAY",
+      "desc": "",
+      "images": [
+        "images/item-mxxiczhm8a9.jpg",
+        "images/item-mxxid92wgzj.jpg",
+        "images/item-mxxides86bv.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "4GB / 64GB",
+      "color": "Blue",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Box and charger"
+    },
     {
       "id": "mxxibsaix9zx",
       "code": "SM-1033",
