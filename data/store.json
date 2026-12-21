@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1036,
+  "nextCode": 1037,
   "items": [
+    {
+      "id": "mxxizbb6soen",
+      "code": "SM-1036",
+      "cat": "acc",
+      "brand": "Samsung",
+      "name": "Watch 6 classic 47mm",
+      "price": 25000,
+      "oldPrice": 0,
+      "short": "Used watch condition 10/9",
+      "desc": "ORIGNAL SAMSUNG",
+      "images": [
+        "images/item-mxxiqo4wp49.jpg",
+        "images/item-mxxir4fnmu2.jpg",
+        "images/item-mxxivc0h1v1.jpg",
+        "images/item-mxxivqkm6pv.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "accType": "other"
+    },
     {
       "id": "mxxip9bvm2n4",
       "code": "SM-1035",
