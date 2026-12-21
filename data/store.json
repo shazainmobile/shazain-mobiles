@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1026,
+  "nextCode": 1027,
   "items": [
+    {
+      "id": "mxxhioyl20hi",
+      "code": "SM-1026",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "S24 ULTRA",
+      "price": 235000,
+      "oldPrice": 0,
+      "short": "Only mobile condition brand new",
+      "desc": "Esim+Physical",
+      "images": [
+        "images/item-mxxhggv5wtd.jpg",
+        "images/item-mxxhgmpr0pp.jpg",
+        "images/item-mxxhgr1072o.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "12GB / 256GB",
+      "color": "Titanium Gray & Black",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "mxxheknigajv",
       "code": "SM-1025",
