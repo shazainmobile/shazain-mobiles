@@ -8,8 +8,31 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1023,
+  "nextCode": 1024,
   "items": [
+    {
+      "id": "mxxh3zp18vmu",
+      "code": "SM-1023",
+      "cat": "used",
+      "brand": "Google",
+      "name": "9A Cpid pta",
+      "price": 85000,
+      "oldPrice": 0,
+      "short": "Only mobile 10/10",
+      "desc": "Cpid Pta Approve",
+      "images": [
+        "images/item-mxxh1kc4q9d.jpg",
+        "images/item-mxxh1un0kc4.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 128GB",
+      "color": "White",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "100",
+      "box": "Phone only"
+    },
     {
       "id": "mxxh08zh36r0",
       "code": "SM-1022",
