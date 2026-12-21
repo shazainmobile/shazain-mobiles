@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1035,
+  "nextCode": 1036,
   "items": [
+    {
+      "id": "mxxip9bvm2n4",
+      "code": "SM-1035",
+      "cat": "used",
+      "brand": "Google",
+      "name": "PIXEL 6A",
+      "price": 45000,
+      "oldPrice": 0,
+      "short": "ORIGNAL PTA APPROVE",
+      "desc": "",
+      "images": [
+        "images/item-mxxint3ngng.jpg",
+        "images/item-mxxinzr1taf.jpg",
+        "images/item-mxxio9gwcje.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 128GB",
+      "color": "Green",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "mxxietpkw0gr",
       "code": "SM-1034",
