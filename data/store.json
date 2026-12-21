@@ -8,8 +8,31 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1018,
+  "nextCode": 1019,
   "items": [
+    {
+      "id": "mxxg6a5bmpe5",
+      "code": "SM-1018",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "A17",
+      "price": 65000,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mxxg3e6pb6a.jpg",
+        "images/item-mxxg3qgvc0n.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-21",
+      "storage": "8GB / 256GB",
+      "color": "Black",
+      "pta": "approved",
+      "condition": "9.5/10",
+      "battery": "100",
+      "box": "Box and cable"
+    },
     {
       "id": "mxxg2frqhofk",
       "code": "SM-1017",
