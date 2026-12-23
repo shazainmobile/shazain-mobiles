@@ -222,3 +222,9 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 .btn{white-space:normal;text-align:center;line-height:1.2}
 /* no glow: flat buttons */
 .btn-main,.btn-main:hover{box-shadow:none}
+
+/* photo turn button; show photos whole, like customers see them */
+.ph-item .rot{position:absolute;top:5px;left:5px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:var(--ink);font-size:18px;cursor:pointer;line-height:1}
+.ph-item img{object-fit:contain;background:var(--o-soft)}
+.row .th img{object-fit:contain;background:var(--o-soft)}
+.photo-tip{font-size:13px;color:var(--muted);margin:0}

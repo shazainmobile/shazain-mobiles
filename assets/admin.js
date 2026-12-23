@@ -310,30 +310,72 @@
     $('#phList').innerHTML = draft.images.map((p, i) => `<div class="ph-item${i === 0 ? ' main' : ''}">
       <img src="${esc(resolve(p))}" alt="Photo ${i + 1}">
       <button type="button" class="rm" data-rm="${i}" aria-label="Remove photo">×</button>
+      <button type="button" class="rot" data-rot="${i}" aria-label="Turn photo">↻</button>
       <button type="button" class="mk" data-mk="${i}">${i === 0 ? 'Main photo' : 'Make main'}</button></div>`).join('')
       || '';
   }
   $('#phList').addEventListener('click', e => {
-    const rm = e.target.closest('[data-rm]'), mk = e.target.closest('[data-mk]');
+    const rm = e.target.closest('[data-rm]'), mk = e.target.closest('[data-mk]'), rot = e.target.closest('[data-rot]');
+    if (rot) { rot.disabled = true; rotatePhoto(+rot.dataset.rot).catch(() => { rot.disabled = false; toast('This photo could not be turned. Try again.', true); }); return; }
     if (rm) { draft.images.splice(+rm.dataset.rm, 1); drawPhotos(); }
     if (mk && +mk.dataset.mk > 0) { const [p] = draft.images.splice(+mk.dataset.mk, 1); draft.images.unshift(p); drawPhotos(); }
   });
 
-  function shrink(file) {
-    return new Promise((res, rej) => {
-      const url = URL.createObjectURL(file);
-      const img = new Image();
-      img.onload = () => {
-        const max = 1400, s = Math.min(1, max / Math.max(img.width, img.height));
-        const w = Math.round(img.width * s), h = Math.round(img.height * s);
-        const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
-        const cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, w, h); cx.drawImage(img, 0, 0, w, h);
-        URL.revokeObjectURL(url);
-        res(cv.toDataURL('image/jpeg', 0.82));
-      };
-      img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('bad image')); };
-      img.src = url;
-    });
+  /* Load a photo the right way up. Phone cameras store "turn this photo" as a hidden tag (EXIF);
+     createImageBitmap with imageOrientation applies it, and we read the tag ourselves as a backup. */
+  function exifOrientation(buf) {
+    try {
+      const v = new DataView(buf);
+      if (v.getUint16(0) !== 0xFFD8) return 1;
+      let off = 2;
+      while (off < v.byteLength - 4) {
+        const marker = v.getUint16(off); off += 2;
+        if (marker === 0xFFE1) {
+          if (v.getUint32(off + 2) !== 0x45786966) return 1;
+          const t = off + 8, little = v.getUint16(t) === 0x4949;
+          const ifd = t + v.getUint32(t + 4, little), n = v.getUint16(ifd, little);
+          for (let i = 0; i < n; i++) { const e = ifd + 2 + i * 12; if (v.getUint16(e, little) === 0x0112) return v.getUint16(e + 8, little); }
+          return 1;
+        } else if ((marker & 0xFF00) !== 0xFF00) break;
+        off += v.getUint16(off);
+      }
+    } catch (err) { /* not a JPEG we can read */ }
+    return 1;
+  }
+  const loadImg = src => new Promise((res, rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = () => rej(new Error('bad image')); img.src = src; });
+  function toCanvas(src, w, h, rot = 0, flip = false) {
+    const max = 1400, s = Math.min(1, max / Math.max(w, h));
+    const dw = Math.round(w * s), dh = Math.round(h * s);
+    const side = rot % 180 !== 0;
+    const cv = document.createElement('canvas'); cv.width = side ? dh : dw; cv.height = side ? dw : dh;
+    const cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, cv.width, cv.height);
+    cx.translate(cv.width / 2, cv.height / 2); cx.rotate(rot * Math.PI / 180); if (flip) cx.scale(-1, 1);
+    cx.drawImage(src, -dw / 2, -dh / 2, dw, dh);
+    return cv.toDataURL('image/jpeg', 0.85);
+  }
+  async function shrink(file) {
+    if (window.createImageBitmap) {
+      try { const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' }); const out = toCanvas(bmp, bmp.width, bmp.height); bmp.close && bmp.close(); return out; } catch (err) { /* fall back below */ }
+    }
+    const url = URL.createObjectURL(file);
+    try {
+      const img = await loadImg(url);
+      // Older browsers ignore the EXIF tag; newer ones already applied it (then naturalWidth matches the turned photo).
+      const o = exifOrientation(await file.slice(0, 131072).arrayBuffer());
+      const css = window.CSS && CSS.supports && CSS.supports('image-orientation', 'from-image');
+      const turn = css ? 0 : ({ 3: 180, 6: 90, 8: 270 }[o] || 0);
+      return toCanvas(img, img.naturalWidth, img.naturalHeight, turn);
+    } finally { URL.revokeObjectURL(url); }
+  }
+  /* Turn a photo by 90° (the ↻ button) */
+  async function rotatePhoto(i) {
+    const old = draft.images[i];
+    const img = await loadImg(resolve(old) + (preview.has(old) ? '' : '?r=' + Date.now()));
+    const dataUrl = toCanvas(img, img.naturalWidth, img.naturalHeight, 90);
+    const path = `images/${slug(form.elements.brand.value + '-' + form.elements.name.value)}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}.jpg`;
+    preview.set(path, dataUrl); pending.set(path, dataUrl.split(',')[1]);
+    draft.images[i] = path;
+    drawPhotos();
   }
   const slug = s => String(s || 'item').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'item';
   $('#phInput').addEventListener('change', e => { const files = [...e.target.files]; e.target.value = ''; addPhotos(files); });

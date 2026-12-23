@@ -334,3 +334,9 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .fbtn,.bagbtn,.btn-r,.btn-r:hover,.nav button.on{box-shadow:none}
 .logo .mark{filter:none}
 .bagbtn{border-color:#fff}
+
+.pta-opt{display:flex;gap:12px;align-items:flex-start;margin:4px 0 12px}
+.pta-opt .num{flex:none;width:30px;height:30px;border-radius:10px;background:var(--r1);color:#fff;display:grid;place-items:center;font-weight:600}
+.pta-opt b{display:block;font-size:16px}
+.pta-opt span:not(.num){display:block;font-size:14px;color:#5a4446}
+.pta-text .btn{width:100%}

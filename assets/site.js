@@ -393,18 +393,12 @@
     smsBtn.href = 'sms:8484' + (d ? '?body=' + d : '');
     if (!d) say('');
     else if (d.length < 15) say(d.length + ' of 15 digits');
-    else say(luhn(d) ? 'Looks right. Now tap a button below.' : 'Please check the number, one digit may be wrong.', luhn(d) ? 'ok' : 'bad');
-  });
-  $('#webocBtn').addEventListener('click', e => {
-    const d = cleanImei();
-    if (d.length !== 15) { e.preventDefault(); say('Please type the full 15-digit IMEI first (dial *#06# to see it).', 'bad'); imeiIn.focus(); return; }
-    try { navigator.clipboard.writeText(d).catch(() => {}); } catch (err) { /* clipboard not allowed */ }
-    say('IMEI copied. On WEBOC, paste it in the box and tap Search.', 'ok');
+    else say(luhn(d) ? 'Looks right. Tap the button below.' : 'Please check the number, one digit may be wrong.', luhn(d) ? 'ok' : 'bad');
   });
   smsBtn.addEventListener('click', e => {
     if (cleanImei().length !== 15) { e.preventDefault(); say('Please type the full 15-digit IMEI first (dial *#06# to see it).', 'bad'); imeiIn.focus(); }
   });
-  $('#ptaForm').addEventListener('submit', e => { e.preventDefault(); $('#webocBtn').click(); });
+  $('#ptaForm').addEventListener('submit', e => { e.preventDefault(); smsBtn.click(); });
 
   /* ---------- routing ---------- */
   const VIEWS = ['home', 'browse', 'saved', 'bag', 'shop'];
