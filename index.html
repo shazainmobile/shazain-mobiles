@@ -13,8 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/ui.css?v=20261223b">
-<link rel="stylesheet" href="assets/site.css?v=20261223b">
+<link rel="stylesheet" href="assets/ui.css?v=20261223d">
+<link rel="stylesheet" href="assets/site.css?v=20261223d">
 </head>
 <body>
 <div class="app" id="top">
@@ -129,20 +129,23 @@
       <div class="card pta" id="pta">
         <div class="pta-text">
           <h2>Check PTA tax &amp; status</h2>
-          <p>Check any phone on the government's own websites before you buy. Dial <b>*#06#</b> on the phone to see its IMEI number.</p>
-          <ol class="steps-s">
-            <li>Type the 15-digit IMEI below.</li>
-            <li>Tap <b>Check tax on WEBOC</b>. The IMEI is copied for you.</li>
-            <li>On WEBOC, paste it in the box and tap <b>Search</b>.</li>
-          </ol>
+          <p>Check any phone on the government's own services before you buy. Dial <b>*#06#</b> on the phone to see its 15-digit IMEI number.</p>
+          <div class="pta-opt">
+            <span class="num">1</span>
+            <div><b>PTA tax (official duty)</b><span>Opens Pakistan Customs' WEBOC page. Type the IMEI there once and tap <b>Search</b>.</span></div>
+          </div>
+          <a class="btn btn-r" id="webocBtn" href="https://www.weboc.gov.pk/Shared/MobileDeviceDutyInformation.aspx" target="_blank" rel="noopener">Check PTA tax on WEBOC</a>
         </div>
         <form class="pta-form" id="ptaForm" novalidate>
+          <div class="pta-opt">
+            <span class="num">2</span>
+            <div><b>PTA status (registered or not)</b><span>Type the IMEI here. Your SMS app opens with the message ready to send to 8484.</span></div>
+          </div>
           <label for="imei">IMEI number</label>
           <input id="imei" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="e.g. 356789012345678">
           <p class="pta-msg" id="ptaMsg" role="status"></p>
-          <a class="btn btn-r" id="webocBtn" href="https://www.weboc.gov.pk/Shared/MobileDeviceDutyInformation.aspx" target="_blank" rel="noopener">Check tax on WEBOC</a>
-          <a class="btn btn-soft" id="smsBtn" href="sms:8484">Check PTA status (SMS 8484)</a>
-          <p class="note">WEBOC is Pakistan Customs' official site and shows the official duty for that IMEI. SMS 8484 is PTA's own service and tells you if the phone is registered.</p>
+          <a class="btn btn-r" id="smsBtn" href="sms:8484">Send to 8484 by SMS</a>
+          <p class="note">WEBOC is Pakistan Customs' official site and does not let other websites fill in its box, so the IMEI is typed there. SMS 8484 is PTA's own service.</p>
         </form>
       </div>
 
@@ -188,7 +191,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/common.js?v=20261223b"></script>
-<script src="assets/site.js?v=20261223b"></script>
+<script src="assets/common.js?v=20261223d"></script>
+<script src="assets/site.js?v=20261223d"></script>
 </body>
 </html>
