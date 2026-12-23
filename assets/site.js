@@ -154,7 +154,7 @@
     $('#banner').outerHTML = `<button class="banner" id="banner" ${maxOff ? 'data-offers' : 'data-view="browse"'}>
       <span class="t1">${maxOff ? 'Up to ' + maxOff + '% off' : 'New &amp; used phones'}</span>
       <span class="t2">${maxOff ? 'Our best prices on phones and accessories' : 'Prices listed. Order on WhatsApp.'}</span>
-      <span class="t3">${maxOff ? 'Shazain Offer' : 'Shazain Mobiles'}</span>${BANNER_ART}</button>`;
+      <span class="t3">${maxOff ? 'Shazain Offer' : 'Shazain Mobiles'}</span></button>`;
     chipRow($('#cats'), true);
 
     const deals = lv.filter(pct).sort((a, b) => pct(b) - pct(a));

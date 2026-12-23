@@ -340,3 +340,17 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .pta-opt b{display:block;font-size:16px}
 .pta-opt span:not(.num){display:block;font-size:14px;color:#5a4446}
 .pta-text .btn{width:100%}
+
+/* photo banners (pictures made with Higgsfield) */
+.banner{background:#E8605F url(../images/site/hero-phones.jpg) 72% 50%/cover no-repeat;color:#fff;min-height:190px}
+.banner .t2{color:rgba(255,255,255,.92)}
+.banner .t1,.banner .t2,.banner .t3{text-shadow:0 1px 2px rgba(120,20,20,.25)}
+.acc-banner{display:flex;margin:22px 0 6px;background:#F7C9C9 url(../images/site/accessories.jpg) 80% 50%/cover no-repeat;color:#2a1416;text-shadow:none}
+.acc-banner .t1,.acc-banner .t2,.acc-banner .t3{text-shadow:none}
+.acc-banner .t2{color:#5a3a3d;max-width:46%}
+.acc-banner .t3{color:#E83A3A;font-size:18px}
+@media(max-width:480px){.banner{background-position:78% 50%}.acc-banner{background-position:86% 50%}.acc-banner .t2{max-width:50%}}
+@media(min-width:700px){
+  .banner{background:linear-gradient(90deg,#DC5D57 0,#DC5D57 28%,rgba(220,93,87,0) 48%),url(../images/site/hero-phones.jpg) right center/auto 150% no-repeat,#DC5D57}
+  .acc-banner{background:linear-gradient(90deg,#F1D2CE 0,#F1D2CE 50%,rgba(241,210,206,0) 72%),url(../images/site/accessories.jpg) right center/auto 160% no-repeat,#F2D4D0;min-height:210px}
+}
