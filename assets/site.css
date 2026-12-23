@@ -55,7 +55,7 @@ svg{flex:none}
 .mic{width:40px;height:40px;border-radius:50%;border:0;background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center}
 .mic.on{background:var(--rs);color:var(--r1)}
 .mic svg{width:20px;height:20px}
-.fbtn{position:relative;width:56px;height:56px;border-radius:18px;border:0;background:var(--r1);color:#fff;cursor:pointer;display:grid;place-items:center;flex:none;box-shadow:0 8px 18px rgba(255,75,75,.28)}
+.fbtn{position:relative;width:56px;height:56px;border-radius:18px;border:0;background:var(--r1);color:#fff;cursor:pointer;display:grid;place-items:center;flex:none}
 .fbtn svg{width:24px;height:24px}
 .fbtn .dot-n{background:var(--ink)}
 
@@ -112,7 +112,7 @@ svg{flex:none}
 .heart{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.06);z-index:2}
 .heart svg{width:18px;height:18px;fill:none;stroke:#B0B0B8;stroke-width:1.8;transition:transform .15s}
 .heart[aria-pressed=true] svg{fill:var(--r1);stroke:var(--r1);transform:scale(1.1)}
-.bagbtn{position:absolute;left:50%;transform:translate(-50%,0);top:calc(100% - 22px);width:44px;height:44px;border-radius:50%;background:var(--r1);color:#fff;border:3px solid #fff;display:grid;place-items:center;cursor:pointer;z-index:2;box-shadow:0 6px 14px rgba(255,75,75,.35)}
+.bagbtn{position:absolute;left:50%;transform:translate(-50%,0);top:calc(100% - 22px);width:44px;height:44px;border-radius:50%;background:var(--r1);color:#fff;border:3px solid #fff;display:grid;place-items:center;cursor:pointer;z-index:2}
 .bagbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bagbtn.in{background:var(--ink);box-shadow:none}
 .card-i .info{padding:28px 6px 0;display:flex;flex-direction:column;gap:3px;flex:1}
@@ -176,7 +176,7 @@ svg{flex:none}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:8px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;text-align:center;line-height:1.2}
 .btn .ic{width:21px;height:21px}
-.btn-r{background:var(--r1);color:#fff;--dot:var(--r1);box-shadow:0 8px 20px rgba(255,75,75,.28)}
+.btn-r{background:var(--r1);color:#fff;--dot:var(--r1)}
 .btn-r:hover{background:var(--r2);--dot:var(--r2)}
 .btn-soft{background:var(--chip);color:var(--ink)}
 .btn-soft:hover{background:#E6E6EA}
@@ -309,7 +309,7 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .hd{display:block}
 .hd-top{display:flex;align-items:center;gap:14px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
-.logo .mark{width:46px;height:46px;filter:drop-shadow(0 6px 12px rgba(255,75,75,.25))}
+.logo .mark{width:46px;height:46px}
 .wm{font-size:23px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;color:var(--ink)}
 .wm b{color:var(--r1);font-weight:700}
 .tagline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-top:10px;padding-left:56px}
@@ -329,3 +329,8 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 }
 @media(max-width:380px){.wm{font-size:20px}.logo .mark{width:40px;height:40px}.ib{width:42px;height:42px}}
 .hd svg.mark{stroke:none}
+
+/* no glow: flat buttons */
+.fbtn,.bagbtn,.btn-r,.btn-r:hover,.nav button.on{box-shadow:none}
+.logo .mark{filter:none}
+.bagbtn{border-color:#fff}

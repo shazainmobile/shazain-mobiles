@@ -15,7 +15,7 @@ svg{flex:none}
 .btn svg{width:19px;height:19px}
 .btn-big{min-height:56px;font-size:16px;padding:0 26px}
 .btn-sm{min-height:44px;padding:0 16px;font-size:14px}
-.btn-main{background:var(--o);color:#fff;box-shadow:0 8px 20px rgba(255,75,75,.28)}
+.btn-main{background:var(--o);color:#fff}
 .btn-main:hover{background:var(--o-d)}
 .btn-soft{background:var(--card);color:var(--ink)}
 .btn-soft:hover{background:#ebebee}
@@ -220,3 +220,5 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 }
 /* buttons never let text spill out */
 .btn{white-space:normal;text-align:center;line-height:1.2}
+/* no glow: flat buttons */
+.btn-main,.btn-main:hover{box-shadow:none}
