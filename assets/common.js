@@ -7,7 +7,7 @@ window.SM = (() => {
 
   const CAT = { new: 'New phone', used: 'Used phone', acc: 'Accessory' };
   const CAT_PLURAL = { new: 'New phones', used: 'Used phones', acc: 'Accessories' };
-  const PTA = { approved: 'PTA approved', 'non-pta': 'Non-PTA' };
+  const PTA = { approved: 'PTA approved', cpid: 'CPID approved', 'non-pta': 'Non-PTA' };
   const ACC_TYPES = {
     charger: 'Charger', cable: 'Cable', powerbank: 'Power bank', earbuds: 'Earbuds / headphones',
     case: 'Cover / case', glass: 'Screen protector', watch: 'Smart watch', other: 'Other'
@@ -81,7 +81,7 @@ window.SM = (() => {
       <rect x="66" y="24" width="36" height="40" rx="10" fill="${b}"/>
       <circle cx="78" cy="36" r="7" fill="#0f1430" opacity=".85"/><circle cx="78" cy="53" r="7" fill="#0f1430" opacity=".85"/>
       <circle cx="93" cy="44" r="3" fill="#fff" opacity=".6"/>
-      <text x="100" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="${txt}" opacity=".75" font-family="Archivo,Arial,sans-serif">${esc((it.brand || '').slice(0, 12))}</text>
+      <text x="100" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="${txt}" opacity=".75" font-family="Outfit,Arial,sans-serif">${esc((it.brand || '').slice(0, 12))}</text>
     </svg>`;
   };
 
@@ -97,7 +97,7 @@ window.SM = (() => {
   };
   const accArt = it => `<svg class="ph acc" viewBox="0 0 200 200" aria-hidden="true">
       <ellipse cx="100" cy="184" rx="48" ry="6" fill="#0f1430" opacity=".1"/>
-      <g fill="none" stroke="#f29400" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${ACC_ICON[it.accType] || ACC_ICON.other}</g>
+      <g fill="none" stroke="#FF4B4B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${ACC_ICON[it.accType] || ACC_ICON.other}</g>
     </svg>`;
 
   /* Image for an item; resolve() lets the admin swap in photos not yet uploaded */

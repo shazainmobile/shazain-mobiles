@@ -1,7 +1,7 @@
 /* Shared look for the shop and the admin panel: colours, font, dropdowns */
 :root{
   color-scheme:light;
-  --bg:#ffffff;--o:#ffa000;--o-d:#e08600;--o-soft:#fff3dc;
+  --bg:#ffffff;--o:#FF4B4B;--o-d:#E83A3A;--o-soft:#FFEAEA;
   --ink:#1c1c21;--muted:#7d7d87;--line:#ececef;--card:#f5f5f6;--paper:#fff;
   --mint:#bdf1cf;--yel:#fde8a3;--lav:#ddccf6;--pink:#f8cbdd;--peach:#fde3d2;
   --wa:#1c9d50;--wa-d:#157f40;--red:#e0483d;--r:30px;
@@ -28,10 +28,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .dd-h{display:none}
 .dd-o{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:0 12px 0 14px;border:0;background:none;border-radius:13px;cursor:pointer;font-size:15px;text-align:left;color:var(--ink)}
 .dd-o:hover,.dd-o:focus{background:var(--card);outline:none}
-.dd-o[aria-selected=true]{background:var(--o-soft);color:#9a5b00;font-weight:600}
+.dd-o[aria-selected=true]{background:var(--o-soft);color:#B42323;font-weight:600}
 .dd-k{width:18px;height:18px;flex:none;fill:none;stroke:var(--o-d);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;visibility:hidden}
 .dd-o[aria-selected=true] .dd-k{visibility:visible}
-.dd-back{position:fixed;inset:0;z-index:999;background:rgba(28,40,32,.4);animation:fade .2s}
+.dd-back{position:fixed;inset:0;z-index:999;background:rgba(27,27,32,.4);animation:fade .2s}
 .dd-list.dd-sheet{left:8px;right:8px;bottom:8px;top:auto;width:auto;max-height:70dvh;border-radius:26px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));animation:ddUp .22s ease-out}
 .dd-sheet .dd-h{display:block;font-weight:600;font-size:17px;padding:8px 14px 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
 .dd-sheet .dd-o{min-height:52px;font-size:16px}
