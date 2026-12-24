@@ -192,16 +192,17 @@
 
   function row(it) {
     const sold = it.status === 'sold';
+    const pta = { approved: ['pta', 'PTA'], cpid: ['cpid', 'CPID'], 'non-pta': ['npta', 'Non-PTA'], jv: ['jv', 'JV'] }[it.pta];
     return `<li class="row${sold ? ' sold' : ''}">
-      <div class="th">${media(it, resolve)}</div>
-      <div>
-        <div class="nm">${esc(it.brand)} ${esc(it.name)}${sold ? '<span class="badge sold">Sold</span>' : ''}${it.sample ? '<span class="badge sample">Sample</span>' : ''}</div>
-        <div class="meta">${esc([specLine(it), it.code].filter(Boolean).join(' · '))}</div>
+      <div class="th">${media(it, resolve)}${sold ? '<span class="tag sold">Sold</span>' : it.sample ? '<span class="tag">Sample</span>' : ''}</div>
+      <div class="info">
+        <div class="nmrow"><div class="nm">${esc(it.brand)} ${esc(it.name)}</div>${pta && it.cat !== 'acc' ? `<span class="badge ${pta[0]}">${pta[1]}</span>` : ''}</div>
+        <div class="meta">${esc([it.storage, it.cat === 'used' && it.condition ? it.condition : '', it.code].filter(Boolean).join(' · '))}</div>
         <div class="pr">${money(it.price)}</div>
       </div>
       <div class="acts">
         <button class="btn btn-line" data-act="edit" data-id="${esc(it.id)}">Edit</button>
-        <button class="btn btn-ghost" data-act="sold" data-id="${esc(it.id)}">${sold ? 'Back in stock' : 'Mark as sold'}</button>
+        <button class="btn btn-ghost" data-act="sold" data-id="${esc(it.id)}">${sold ? 'In stock' : 'Sold'}</button>
         <button class="btn btn-danger-soft" data-act="del" data-id="${esc(it.id)}">Delete</button>
       </div>
     </li>`;

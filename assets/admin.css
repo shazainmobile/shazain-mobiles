@@ -238,3 +238,63 @@ legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
 .top .logo .wm .w1{font-size:26px}
 @media(max-width:560px){.top .logo .wm .w1{font-size:22px}.top .logo .wm .w2{font-size:8px}}
 .wm svg.ph,.wm svg.ph *{stroke:none}
+
+/* ============ Same look as the website ============ */
+body,button,input,textarea,select{font-family:Outfit,system-ui,sans-serif}
+:root{--r1:#FF4B4B;--rs:#FFEAEA;--chip:#F2F2F4}
+/* header: round icon buttons like the shop */
+.top{box-shadow:none;border-bottom:1px solid var(--line)}
+.top .btn-soft{background:#fff;box-shadow:0 0 0 1.5px var(--line) inset}
+.top .btn-soft:hover{background:var(--chip)}
+@media(max-width:560px){.top .btn-soft{width:48px;min-height:48px;padding:0;border-radius:50%}}
+/* red banner with the same devices picture as the home page */
+.head{position:relative;overflow:hidden;border-radius:28px;padding:26px 26px;min-height:170px;align-items:center;background:linear-gradient(180deg,#B9594E,#D9ABA5);color:#fff;margin-bottom:20px}
+.head::after{content:"";position:absolute;inset:0;background:url(../images/site/hero-mix.jpg) right center/auto 118% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 42%,#000 62%);mask-image:linear-gradient(90deg,transparent 42%,#000 62%);pointer-events:none}
+.head>*{position:relative;z-index:1}
+.head h1{color:#fff;font-size:clamp(28px,4vw,38px);font-weight:700}
+.head h1 .o{color:#fff}
+.head .sub{color:rgba(255,255,255,.92);margin-top:6px}
+.head .btn-main{background:#fff;color:var(--r1)}
+.head .btn-main:hover{background:#fff4f4}
+@media(max-width:700px){.head{min-height:150px;padding:22px 20px}.head::after{background-size:auto 92%;background-position:right bottom;-webkit-mask-image:linear-gradient(90deg,transparent 12%,#000 34%);mask-image:linear-gradient(90deg,transparent 12%,#000 34%)}.head .head-t{max-width:52%}.head h1{font-size:28px}}
+/* section buttons: grey pills like "Popular Categories" */
+.tabs{background:none;padding:0;gap:10px;display:flex;overflow-x:auto;scrollbar-width:none;border-radius:0;margin-bottom:16px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;background:var(--chip);color:#222226;border-radius:999px;min-height:48px;padding:0 22px;font-size:16px;font-weight:500;box-shadow:none}
+.tabs button[aria-selected="true"],.tabs button.on{background:var(--r1);color:#fff}
+/* search: white pill with border, like the shop */
+.search{background:#fff;border-radius:999px;box-shadow:0 0 0 1.5px var(--line) inset;min-height:54px;padding:0 20px}
+.search svg{stroke:#6b6b74}
+.search input{background:transparent}
+/* items: product cards like the website */
+.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;padding:0;list-style:none}
+.rows .empty{grid-column:1/-1}
+.row{display:flex;flex-direction:column;align-items:stretch;gap:10px;background:#fff;padding:0;border-radius:0;box-shadow:none}
+.row .th{position:relative;width:100%;height:auto;aspect-ratio:1/1;border-radius:22px;background:var(--rs);display:grid;place-items:center;overflow:hidden}
+.row .th img{width:84%;height:84%;object-fit:contain;background:none}
+.row .th svg{width:70%;height:70%}
+.row .tag{position:absolute;left:10px;top:10px;background:#222226;color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px}
+.row .tag.sold{background:var(--r1)}
+.row .info{padding:0 4px;min-width:0}
+.row .nmrow{display:flex;align-items:center;gap:6px;min-width:0}
+.row .nm{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.row .nmrow .badge{flex:none;font-size:11px;padding:3px 8px;border-radius:999px;font-weight:600}
+.badge.pta{background:#E6F7EC;color:#11683A}.badge.cpid{background:#FFF1DB;color:#8A5200}.badge.npta{background:var(--rs);color:#B42323}.badge.jv{background:#ECEBFF;color:#3E33B5}
+.row .meta{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.row .pr{font-size:18px;font-weight:700;margin-top:4px}
+.row .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 0 4px}
+.row .acts .btn{min-height:42px;padding:0 10px;font-size:14px;width:100%}
+.row .acts [data-act="edit"]{grid-column:1/-1;background:var(--r1);color:#fff;box-shadow:none}
+.row .acts .btn-ghost{background:var(--chip)}
+.row.sold .th{opacity:.6}
+@media(max-width:560px){.rows{grid-template-columns:1fr 1fr;gap:12px}.row .nm{font-size:15px}.row .pr{font-size:16px}.row .acts .btn{min-height:40px;font-size:13px}}
+/* bottom: floating white pill like the shop's menu */
+.add-bar{background:none;box-shadow:none;border:0;padding:0 14px calc(14px + env(safe-area-inset-bottom))}
+.add-pill{background:#fff;border-radius:999px;padding:8px;box-shadow:0 10px 30px rgba(28,28,33,.14);max-width:520px;margin:0 auto}
+.add-pill .btn{width:100%}
+/* setup page: same card and pink touch */
+.setup{background:linear-gradient(180deg,#fff 0,#fff 60%,var(--rs))}
+.setup-card h1 .o{color:var(--r1)}
+.head::after{-webkit-mask-image:linear-gradient(270deg,#000 0,#000 220px,transparent 345px);mask-image:linear-gradient(270deg,#000 0,#000 220px,transparent 345px)}
+@media(max-width:700px){.head::after{-webkit-mask-image:linear-gradient(270deg,#000 0,#000 150px,transparent 235px);mask-image:linear-gradient(270deg,#000 0,#000 150px,transparent 235px)}.main{padding-bottom:120px}}
+.head{flex-direction:column;align-items:flex-start;justify-content:center;gap:16px}

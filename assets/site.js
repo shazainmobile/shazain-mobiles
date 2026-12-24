@@ -121,7 +121,7 @@
   function card(it) {
     const sold = it.status === 'sold';
     const tag = sold ? '<span class="tag soldtag">Sold</span>' : it.cat === 'new' ? '<span class="tag">New</span>' : it.cat === 'used' ? '<span class="tag used">Used</span>' : pct(it) ? `<span class="tag">-${pct(it)}%</span>` : '';
-    const badge = it.pta === 'approved' ? '<span class="badge pta">PTA</span>' : it.pta === 'cpid' ? '<span class="badge cpid">CPID</span>' : it.pta === 'non-pta' ? '<span class="badge npta">Non-PTA</span>' : '';
+    const badge = it.pta === 'approved' ? '<span class="badge pta">PTA</span>' : it.pta === 'cpid' ? '<span class="badge cpid">CPID</span>' : it.pta === 'non-pta' ? '<span class="badge npta">Non-PTA</span>' : it.pta === 'jv' ? '<span class="badge jv">JV</span>' : '';
     const sub = [it.brand, it.cat !== 'acc' ? it.storage : (SM.ACC_TYPES[it.accType] || '')].filter(Boolean).join(' · ');
     const inb = bagQty(it.id) > 0;
     return `<article class="card-i${sold ? ' sold' : ''}">
@@ -181,7 +181,7 @@
 
   function renderBrowse() {
     chipRow($('#cats2'), false);
-    const t = st.offers ? 'Offers' : st.cat ? CAT_PLURAL[st.cat] : st.pta ? PTA[st.pta] + ' phones' : st.brand ? st.brand : st.q ? 'Search results' : 'All products';
+    const t = st.offers ? 'Offers' : st.cat ? CAT_PLURAL[st.cat] : st.pta ? (st.pta === 'jv' ? 'JV iPhones' : PTA[st.pta] + ' phones') : st.brand ? st.brand : st.q ? 'Search results' : 'All products';
     $('#browseTitle').textContent = t;
     const pills = [];
     if (st.q) pills.push(['q', `“${st.q}” ×`]);
@@ -262,7 +262,7 @@
     const thumbs = imgs.length > 1 ? `<div class="thumbs">${imgs.map((s, i) => `<button data-th="${i}" class="${i ? '' : 'on'}" aria-label="Photo ${i + 1}"><img src="${esc(s)}" alt=""></button>`).join('')}</div>` : '';
     const chips = [
       it.cat === 'used' && it.condition ? `<span class="badge" style="background:var(--chip)">Condition ${esc(it.condition)}</span>` : '',
-      it.pta === 'approved' ? '<span class="badge pta">PTA approved</span>' : it.pta === 'cpid' ? '<span class="badge cpid">CPID approved</span>' : it.pta === 'non-pta' ? '<span class="badge npta">Non-PTA</span>' : '',
+      it.pta === 'approved' ? '<span class="badge pta">PTA approved</span>' : it.pta === 'cpid' ? '<span class="badge cpid">CPID approved</span>' : it.pta === 'non-pta' ? '<span class="badge npta">Non-PTA</span>' : it.pta === 'jv' ? '<span class="badge jv">JV</span>' : '',
       sold ? '<span class="badge soldtag">Sold</span>' : ''
     ].join('');
     const text = [it.short, it.desc].filter(Boolean).join('\n');
@@ -315,7 +315,7 @@
     const opt = (group, val, label) => `<button data-g="${group}" data-v="${esc(val)}" class="${draft[group] === val ? 'on' : ''}">${esc(label)}</button>`;
     $('#fCat').innerHTML = [['', 'All'], ...ORDER.map(c => [c, CAT_PLURAL[c]])].map(([v, l]) => opt('cat', v, l)).join('');
     $('#fBrand').innerHTML = [['', 'All brands'], ...brands().map(b => [b, b])].map(([v, l]) => opt('brand', v, l)).join('');
-    $('#fPta').innerHTML = [['', 'Any'], ['approved', 'PTA approved'], ['cpid', 'CPID approved'], ['non-pta', 'Non-PTA']].map(([v, l]) => opt('pta', v, l)).join('');
+    $('#fPta').innerHTML = [['', 'Any'], ['approved', 'PTA approved'], ['cpid', 'CPID approved'], ['non-pta', 'Non-PTA'], ['jv', 'JV']].map(([v, l]) => opt('pta', v, l)).join('');
     $('#fSort').innerHTML = [['new', 'Newest'], ['low', 'Price: low to high'], ['high', 'Price: high to low']].map(([v, l]) => opt('sort', v, l)).join('');
   }
   $('#filterBtn').addEventListener('click', () => { draft = { cat: st.cat, brand: st.brand, pta: st.pta, sort: st.sort }; drawSheet(); fs.showModal(); });

@@ -7,7 +7,7 @@ window.SM = (() => {
 
   const CAT = { new: 'New phone', used: 'Used phone', acc: 'Accessory' };
   const CAT_PLURAL = { new: 'New phones', used: 'Used phones', acc: 'Accessories' };
-  const PTA = { approved: 'PTA approved', cpid: 'CPID approved', 'non-pta': 'Non-PTA' };
+  const PTA = { approved: 'PTA approved', cpid: 'CPID approved', 'non-pta': 'Non-PTA', jv: 'JV' };
   const ACC_TYPES = {
     charger: 'Charger', cable: 'Cable', powerbank: 'Power bank', earbuds: 'Earbuds / headphones',
     case: 'Cover / case', glass: 'Screen protector', watch: 'Smart watch', other: 'Other'
