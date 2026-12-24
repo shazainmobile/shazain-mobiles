@@ -269,7 +269,7 @@
     const buy = esc(waLink(store.shop, orderText(it, store.shop, itemUrl(it))));
     $('#pdBody').innerHTML = `<button class="pd-close" data-close aria-label="Close">×</button>
       <div class="pd-wrap">
-        <div class="pd-media"><div class="pd-stage"><div class="gal" id="gal">${slides}</div><span class="ring"></span>${heartBtn(it)}</div>${thumbs}</div>
+        <div class="pd-media"><div class="pd-stage"><div class="gal" id="gal">${slides}</div>${heartBtn(it)}</div>${thumbs}</div>
         <div class="pd-info">
           <h2>${esc(it.name)}</h2>
           <div class="sub">${esc(it.brand)} · ${esc(CAT[it.cat])}</div>

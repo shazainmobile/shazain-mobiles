@@ -251,7 +251,6 @@ dialog.sheet::backdrop{background:rgba(27,27,32,.45)}
 .gal>*{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center}
 .gal img{width:100%;height:100%;object-fit:contain;padding:20px}
 .gal .ph{width:78%;height:78%}
-.ring{position:absolute;left:12%;right:12%;bottom:16%;height:18%;border:2px solid rgba(255,75,75,.55);border-radius:50%;pointer-events:none}
 .thumbs{display:flex;gap:8px;justify-content:center;margin-top:-34px;position:relative;z-index:2;padding:0 12px;flex-wrap:wrap}
 .thumbs button{width:52px;height:52px;border-radius:14px;border:2px solid #fff;background:#fff;padding:3px;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.08)}
 .thumbs button.on{border-color:var(--r1)}
@@ -340,7 +339,7 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .pta-text .btn{width:100%}
 
 /* photo banners (pictures made with Higgsfield) */
-.banner{background:#E8605F url(../images/site/hero-phones.jpg) 72% 50%/cover no-repeat;color:#fff;min-height:190px}
+.banner{background:#C55E52 url(../images/site/hero-mix.jpg) 72% 50%/cover no-repeat;color:#fff;min-height:190px}
 .banner .t2{color:rgba(255,255,255,.92)}
 .banner .t1,.banner .t2,.banner .t3{text-shadow:0 1px 2px rgba(120,20,20,.25)}
 .acc-banner{display:flex;margin:22px 0 6px;background:#F7C9C9 url(../images/site/accessories.jpg) 80% 50%/cover no-repeat;color:#2a1416;text-shadow:none}
@@ -349,7 +348,7 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .acc-banner .t3{color:#E83A3A;font-size:18px}
 @media(max-width:480px){.banner{background-position:78% 50%}.acc-banner{background-position:86% 50%}.acc-banner .t2{max-width:50%}}
 @media(min-width:700px){
-  .banner{background:linear-gradient(90deg,#DC5D57 0,#DC5D57 28%,rgba(220,93,87,0) 48%),url(../images/site/hero-phones.jpg) right center/auto 150% no-repeat,#DC5D57}
+  .banner{background:linear-gradient(90deg,#C55E52 0,#C55E52 26%,rgba(197,94,82,0) 46%),url(../images/site/hero-mix.jpg) right center/auto 150% no-repeat,#C55E52}
   .acc-banner{background:linear-gradient(90deg,#F1D2CE 0,#F1D2CE 50%,rgba(241,210,206,0) 72%),url(../images/site/accessories.jpg) right center/auto 160% no-repeat,#F2D4D0;min-height:210px}
 }
 
@@ -360,3 +359,18 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .wm .ph{position:absolute;left:50%;bottom:.6em;width:.23em;height:.4em;transform:translateX(-50%)}
 .wm .w2{font-family:Outfit,system-ui,sans-serif;font-weight:500;font-size:10px;letter-spacing:.5em;padding-left:.5em;color:#FF4B4B;margin-top:4px}
 .wm svg.ph,.wm svg.ph *{stroke:none}
+
+/* product photos: always show the whole photo inside the box, no scrolling or zoom */
+.gal{aspect-ratio:1/1;max-height:min(60vh,560px)}
+.gal>*{position:relative;height:100%;min-height:0;overflow:hidden}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px}
+.thumbs{margin-top:10px}
+.thumbs img{object-fit:contain;background:var(--rs)}
+@media(max-width:760px){.gal{aspect-ratio:1/1}}
+/* home banner: mixed devices on the right, fading softly into the red background */
+.banner{position:relative;overflow:hidden;background:linear-gradient(180deg,#B9594E,#D9ABA5)}
+.banner::after{content:"";position:absolute;inset:0;background:url(../images/site/hero-mix.jpg) right bottom/auto 96% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 30%);mask-image:linear-gradient(90deg,transparent 8%,#000 30%);pointer-events:none}
+.banner>*{position:relative;z-index:1}
+.banner .t1,.banner .t2,.banner .t3{max-width:50%}
+@media(max-width:480px){.banner .t1{font-size:15px;max-width:44%}.banner .t2{font-size:13px;max-width:44%}.banner .t3{font-size:21px;max-width:46%}}
+@media(min-width:700px){.banner::after{background-position:right center;background-size:auto 118%;-webkit-mask-image:linear-gradient(90deg,transparent 40%,#000 60%);mask-image:linear-gradient(90deg,transparent 40%,#000 60%)}}
