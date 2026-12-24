@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1046,
+  "nextCode": 1047,
   "items": [
+    {
+      "id": "my1o9shiyywg",
+      "code": "SM-1046",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "FOLD 8ULTRA",
+      "price": 330000,
+      "oldPrice": 0,
+      "short": "JUST BOX OPEN",
+      "desc": "FULL SIM TIME 10 days used only",
+      "images": [
+        "images/item-my1o8nt3lz3.jpg",
+        "images/item-my1o8nywtk8.jpg",
+        "images/item-my1o8o492a0.jpg",
+        "images/item-my1o8o9emw1.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "12GB / 256GB",
+      "color": "Black",
+      "pta": "non-pta",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Complete box"
+    },
     {
       "id": "my1dc7l1fd00",
       "code": "SM-1045",
