@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1040,
+  "nextCode": 1041,
   "items": [
+    {
+      "id": "my1a9flsiifj",
+      "code": "SM-1040",
+      "cat": "used",
+      "brand": "Apple",
+      "name": "IPHONE 17 PROMAX",
+      "price": 270000,
+      "oldPrice": 0,
+      "short": "Dual Esim All ok",
+      "desc": "Sim time Available 2 month",
+      "images": [
+        "images/item-my1a5msvro4.jpg",
+        "images/item-my1a5th9lez.jpg",
+        "images/item-my1a67mh14u.jpg",
+        "images/apple-iphone-17-promax-my1a844ex0q.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "256GB",
+      "color": "Silver",
+      "pta": "non-pta",
+      "condition": "9.5/10",
+      "battery": "91",
+      "box": "Box and cable"
+    },
     {
       "id": "my1a51ubwdek",
       "code": "SM-1039",
