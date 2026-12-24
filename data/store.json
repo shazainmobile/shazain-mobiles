@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1042,
+  "nextCode": 1043,
   "items": [
+    {
+      "id": "my1anu59z9lm",
+      "code": "SM-1042",
+      "cat": "used",
+      "brand": "Apple",
+      "name": "IPHONE 16 PRO JV",
+      "price": 155000,
+      "oldPrice": 0,
+      "short": "SIM LOKED",
+      "desc": "",
+      "images": [
+        "images/item-my1ajzf92d4.jpg",
+        "images/item-my1akebpswq.jpg",
+        "images/item-my1akpfu7u4.jpg",
+        "images/item-my1akxk6w8d.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "128GB",
+      "color": "Desert Titanium",
+      "pta": "",
+      "condition": "10/10",
+      "battery": "86",
+      "box": "Box and cable"
+    },
     {
       "id": "my1ahzaysloz",
       "code": "SM-1041",
