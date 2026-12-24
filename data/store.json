@@ -8,8 +8,34 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1039,
+  "nextCode": 1040,
   "items": [
+    {
+      "id": "my1a51ubwdek",
+      "code": "SM-1039",
+      "cat": "used",
+      "brand": "Apple",
+      "name": "IPHONE 17 PROMAX",
+      "price": 255000,
+      "oldPrice": 0,
+      "short": "LL/A dual Esim",
+      "desc": "Condition 9/10 no open no repair just hard cover Marks",
+      "images": [
+        "images/item-my19z0qktrh.jpg",
+        "images/item-my19zh5m4aq.jpg",
+        "images/item-my19znxyirs.jpg",
+        "images/item-my19zwvui5n.jpg",
+        "images/item-my1a0ssefgm.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "512GB",
+      "color": "Orange",
+      "pta": "non-pta",
+      "condition": "9/10",
+      "battery": "92",
+      "box": "Box and cable"
+    },
     {
       "id": "my19v7i7ovha",
       "code": "SM-1038",
