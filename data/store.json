@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1045,
+  "nextCode": 1046,
   "items": [
+    {
+      "id": "my1dc7l1fd00",
+      "code": "SM-1045",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "SAMSUNG S25 ULTRA",
+      "price": 225000,
+      "oldPrice": 0,
+      "short": "TEXPAID ONLY BUY AND USE",
+      "desc": "ESIM+PHYSICAL SIM",
+      "images": [
+        "images/item-my1da0oej4e.jpg",
+        "images/item-my1da5pvg8x.jpg",
+        "images/item-my1daflgyw0.jpg",
+        "images/item-my1daq3kn6y.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "12GB / 256GB",
+      "color": "SKYBLUE",
+      "pta": "cpid",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "my1b9qzdj98p",
       "code": "SM-1044",
