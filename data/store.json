@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1038,
+  "nextCode": 1039,
   "items": [
+    {
+      "id": "my19v7i7ovha",
+      "code": "SM-1038",
+      "cat": "used",
+      "brand": "Apple",
+      "name": "17 pro max",
+      "price": 270000,
+      "oldPrice": 0,
+      "short": "BEST PRICE",
+      "desc": "DUAL PHYSICAL SIM NON PTA",
+      "images": [
+        "images/item-my19oqy8zu6.jpg",
+        "images/item-my19pf42iya.jpg",
+        "images/item-my19pmoyxjm.jpg",
+        "images/item-my19q84v6dh.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "256GB",
+      "color": "Orange",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "90",
+      "box": "Box and cable"
+    },
     {
       "id": "mxxjak7i1dvt",
       "code": "SM-1037",
