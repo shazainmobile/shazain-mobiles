@@ -431,3 +431,5 @@
   }
   start();
 }
+{ const dev = document.querySelector('.foot .dev');
+  if (dev && 'IntersectionObserver' in window) { dev.classList.add('wait'); new IntersectionObserver(e => dev.classList.toggle('wait', !e[e.length - 1].isIntersecting), { threshold: .35 }).observe(dev); } }
