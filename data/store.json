@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1041,
+  "nextCode": 1042,
   "items": [
+    {
+      "id": "my1ahzaysloz",
+      "code": "SM-1041",
+      "cat": "used",
+      "brand": "Apple",
+      "name": "IPHONE 16 PROMAX",
+      "price": 210000,
+      "oldPrice": 0,
+      "short": "1ESim+1Phyical Sim",
+      "desc": "No open no repair",
+      "images": [
+        "images/item-my1adpx7ntd.jpg",
+        "images/item-my1adx20b7g.jpg",
+        "images/item-my1aea5z53c.jpg",
+        "images/item-my1aey3qmfw.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "256GB",
+      "color": "Desert Titanum",
+      "pta": "non-pta",
+      "condition": "10/10",
+      "battery": "91",
+      "box": "Complete box"
+    },
     {
       "id": "my1a9flsiifj",
       "code": "SM-1040",
