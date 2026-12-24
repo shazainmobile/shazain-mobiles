@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1043,
+  "nextCode": 1044,
   "items": [
+    {
+      "id": "my1b0nuc8est",
+      "code": "SM-1043",
+      "cat": "used",
+      "brand": "Apple",
+      "name": "IPHONE 15 JV",
+      "price": 99000,
+      "oldPrice": 0,
+      "short": "VERY GOOD CONDITION",
+      "desc": "",
+      "images": [
+        "images/item-my1ayoi7sdx.jpg",
+        "images/item-my1ayzdibzg.jpg",
+        "images/item-my1azfwrcb2.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "128GB",
+      "color": "Black",
+      "pta": "",
+      "condition": "10/10",
+      "battery": "99",
+      "box": "Complete box"
+    },
     {
       "id": "my1anu59z9lm",
       "code": "SM-1042",
