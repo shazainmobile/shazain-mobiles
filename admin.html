@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/ui.css?v=20261224b">
-<link rel="stylesheet" href="assets/admin.css?v=20261224b">
+<link rel="stylesheet" href="assets/ui.css?v=20261224c">
+<link rel="stylesheet" href="assets/admin.css?v=20261224c">
 </head>
 <body>
 
@@ -62,7 +62,7 @@
 
   <main class="main">
     <div class="head">
-      <div>
+      <div class="head-t">
         <h1><span class="o">Your</span> items</h1>
         <p class="sub" id="summary"></p>
       </div>
@@ -101,7 +101,7 @@
 </div>
 
 <!-- Phone: big add button at the bottom -->
-<div class="add-bar" id="addBar" hidden><button class="btn btn-main btn-big" id="addBtnM"><span class="plus" aria-hidden="true">+</span>Add phone or accessory</button></div>
+<div class="add-bar" id="addBar" hidden><div class="add-pill"><button class="btn btn-main btn-big" id="addBtnM"><span class="plus" aria-hidden="true">+</span>Add phone or accessory</button></div></div>
 
 <!-- Add / edit item -->
 <dialog id="editor" class="sheet" aria-label="Add or edit item">
@@ -143,6 +143,7 @@
           <label><input type="radio" name="pta" value="approved"><span>PTA approved</span></label>
           <label><input type="radio" name="pta" value="cpid"><span>CPID approved</span></label>
           <label><input type="radio" name="pta" value="non-pta"><span>Non-PTA</span></label>
+          <label><input type="radio" name="pta" value="jv"><span>JV <small>&nbsp;(Apple)</small></span></label>
           <label><input type="radio" name="pta" value=""><span>Don't show</span></label>
         </fieldset>
         <div class="cols" data-for="used">
@@ -210,7 +211,7 @@
 <div class="busy" id="busy" hidden><div><span class="spin"></span><b id="busyText">Saving…</b><small>Please keep this page open.</small></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/common.js?v=20261224b"></script>
-<script src="assets/admin.js?v=20261224b"></script>
+<script src="assets/common.js?v=20261224c"></script>
+<script src="assets/admin.js?v=20261224c"></script>
 </body>
 </html>
