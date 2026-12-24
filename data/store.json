@@ -8,8 +8,31 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1044,
+  "nextCode": 1045,
   "items": [
+    {
+      "id": "my1b9qzdj98p",
+      "code": "SM-1044",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "A57 5G",
+      "price": 145000,
+      "oldPrice": 0,
+      "short": "Like Brand new",
+      "desc": "In Warranty 7 month",
+      "images": [
+        "images/item-my1b573pcmn.jpg",
+        "images/item-my1b5gdfk96.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-24",
+      "storage": "12GB / 256GB",
+      "color": "Navey blue",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Box and cable"
+    },
     {
       "id": "my1b0nuc8est",
       "code": "SM-1043",
