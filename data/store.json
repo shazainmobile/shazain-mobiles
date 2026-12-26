@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1048,
+  "nextCode": 1049,
   "items": [
+    {
+      "id": "my4fvegbg42q",
+      "code": "SM-1048",
+      "cat": "new",
+      "brand": "Samsung",
+      "name": "TAB A11 Wifi",
+      "price": 55000,
+      "oldPrice": 0,
+      "short": "NON ACTIVE",
+      "desc": "",
+      "images": [
+        "images/item-my4fu1dfnib.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-26",
+      "storage": "8GB / 128GB",
+      "color": "ALL",
+      "pta": "",
+      "warranty": ""
+    },
     {
       "id": "my47xk5jxw02",
       "code": "SM-1047",
