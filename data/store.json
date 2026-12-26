@@ -8,8 +8,31 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1047,
+  "nextCode": 1048,
   "items": [
+    {
+      "id": "my47xk5jxw02",
+      "code": "SM-1047",
+      "cat": "used",
+      "brand": "Google",
+      "name": "PIXEL 8PRO",
+      "price": 115000,
+      "oldPrice": 0,
+      "short": "ORIGNAL PTA NOT OPEN ALL OK",
+      "desc": "GOOD PRICE",
+      "images": [
+        "images/item-my47uv2eq4u.jpg",
+        "images/item-my47vb58rs5.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-26",
+      "storage": "12GB/128GB",
+      "color": "Gold",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "my1o9shiyywg",
       "code": "SM-1046",
