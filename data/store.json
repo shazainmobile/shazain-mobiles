@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1050,
+  "nextCode": 1051,
   "items": [
+    {
+      "id": "my4g0uapnb3w",
+      "code": "SM-1050",
+      "cat": "new",
+      "brand": "Tecno",
+      "name": "Pova curve 2 5g",
+      "price": 94500,
+      "oldPrice": 0,
+      "short": "Non active",
+      "desc": "",
+      "images": [
+        "images/item-my4fzbyim6c.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-26",
+      "storage": "8GB / 256GB",
+      "color": "All",
+      "pta": "",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my4fy9zvc5sm",
       "code": "SM-1049",
