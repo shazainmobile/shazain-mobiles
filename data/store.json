@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1049,
+  "nextCode": 1050,
   "items": [
+    {
+      "id": "my4fy9zvc5sm",
+      "code": "SM-1049",
+      "cat": "new",
+      "brand": "Tecno",
+      "name": "Spark50pro",
+      "price": 68000,
+      "oldPrice": 0,
+      "short": "Non Active",
+      "desc": "",
+      "images": [
+        "images/item-my4fx6us2v1.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-26",
+      "storage": "8GB / 128GB",
+      "color": "ALL",
+      "pta": "",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my4fvegbg42q",
       "code": "SM-1048",
