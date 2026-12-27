@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1056,
+  "nextCode": 1057,
   "items": [
+    {
+      "id": "my5r1ck90mow",
+      "code": "SM-1056",
+      "cat": "new",
+      "brand": "Itel",
+      "name": "A50c",
+      "price": 22000,
+      "oldPrice": 0,
+      "short": "NON ACTIVE",
+      "desc": "",
+      "images": [
+        "images/item-my5qzovlkc0.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-27",
+      "storage": "2GB / 64GB",
+      "color": "ALL",
+      "pta": "approved",
+      "warranty": ""
+    },
     {
       "id": "my5qyah3sfm8",
       "code": "SM-1055",
