@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1053,
+  "nextCode": 1054,
   "items": [
+    {
+      "id": "my5o320c6e1j",
+      "code": "SM-1053",
+      "cat": "new",
+      "brand": "vivo",
+      "name": "Y05",
+      "price": 53000,
+      "oldPrice": 0,
+      "short": "Non active",
+      "desc": "",
+      "images": [
+        "images/item-my5o2conq7m.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-27",
+      "storage": "4GB / 128GB",
+      "color": "ALL",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my5o0zsupee5",
       "code": "SM-1052",
