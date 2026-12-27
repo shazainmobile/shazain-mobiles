@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1052,
+  "nextCode": 1053,
   "items": [
+    {
+      "id": "my5o0zsupee5",
+      "code": "SM-1052",
+      "cat": "new",
+      "brand": "OPPO",
+      "name": "A6C",
+      "price": 44500,
+      "oldPrice": 0,
+      "short": "Non active",
+      "desc": "",
+      "images": [
+        "images/item-my5o0793xam.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-27",
+      "storage": "4GB / 64GB",
+      "color": "Brown",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my5n1fwk24ah",
       "code": "SM-1051",
