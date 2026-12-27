@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1059,
+  "nextCode": 1060,
   "items": [
+    {
+      "id": "my5ra5hikvr3",
+      "code": "SM-1059",
+      "cat": "new",
+      "brand": "Xiaomi",
+      "name": "POCO C85",
+      "price": 55000,
+      "oldPrice": 0,
+      "short": "NON ACTIVE",
+      "desc": "",
+      "images": [
+        "images/item-my5r9214qsl.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-27",
+      "storage": "8GB / 256GB",
+      "color": "All",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my5r8h5gqfvx",
       "code": "SM-1058",
