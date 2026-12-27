@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1051,
+  "nextCode": 1052,
   "items": [
+    {
+      "id": "my5n1fwk24ah",
+      "code": "SM-1051",
+      "cat": "used",
+      "brand": "vivo",
+      "name": "V70",
+      "price": 155000,
+      "oldPrice": 0,
+      "short": "VIP DEAL",
+      "desc": "",
+      "images": [
+        "images/item-my5mzp5esai.jpg",
+        "images/item-my5mzw4efn0.jpg",
+        "images/item-my5n04jg6j5.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-27",
+      "storage": "12GB / 256GB",
+      "color": "Gray",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Box and charger"
+    },
     {
       "id": "my4g0uapnb3w",
       "code": "SM-1050",
