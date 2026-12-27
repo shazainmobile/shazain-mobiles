@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1057,
+  "nextCode": 1058,
   "items": [
+    {
+      "id": "my5r6my21bvp",
+      "code": "SM-1057",
+      "cat": "new",
+      "brand": "Itel",
+      "name": "A100c",
+      "price": 27000,
+      "oldPrice": 0,
+      "short": "Non active",
+      "desc": "",
+      "images": [
+        "images/item-my5r51xao32.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-27",
+      "storage": "3GB / 128GB",
+      "color": "All",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my5r1ck90mow",
       "code": "SM-1056",
