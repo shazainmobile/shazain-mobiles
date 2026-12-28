@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1063,
+  "nextCode": 1064,
   "items": [
+    {
+      "id": "my782ymlqt1i",
+      "code": "SM-1063",
+      "cat": "new",
+      "brand": "Samsung",
+      "name": "A57 5G",
+      "price": 150500,
+      "oldPrice": 0,
+      "short": "Non Active",
+      "desc": "",
+      "images": [
+        "images/item-my781gi8jbi.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-28",
+      "storage": "8GB / 256GB",
+      "color": "Silver & Navey blue",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my780d5kxhaf",
       "code": "SM-1062",
