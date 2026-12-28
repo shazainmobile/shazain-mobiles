@@ -57,6 +57,7 @@
   /* ---------- shop details ---------- */
   function applyShop() {
     const s = store.shop;
+    $('#notice').textContent = s.notice || ''; $('#notice').hidden = !s.notice;
     $$('[data-shop]').forEach(el => { const v = s[el.dataset.shop]; if (v) el.textContent = v; });
     const hi = 'Assalam o Alaikum ' + (s.name || '') + ', I have a question.';
     $$('[data-wa]').forEach(a => { a.href = waLink(s, hi); a.target = '_blank'; a.rel = 'noopener'; });
@@ -148,13 +149,26 @@
   }
 
   /* ---------- views ---------- */
+  /* Banner words come from the admin panel (Offer banner). Empty or finished offers go back to the normal words. */
+  function drawBanner(maxOff) {
+    const raw = store.banner || {}, d = new Date();
+    const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const b = raw.until && raw.until < today ? {} : raw;
+    const own = !!(b.top || b.text || b.big);
+    const w = own ? [b.top, b.text, b.big] : maxOff ? ['Up to ' + maxOff + '% off', 'Our best prices on phones and accessories', 'Shazain Offer']
+      : ['New & used phones', 'Prices listed. Order on WhatsApp.', 'Shazain Mobiles'];
+    const el = $('#banner');
+    ['.t1', '.t2', '.t3'].forEach((c, i) => { const x = $(c, el); x.textContent = w[i] || ''; x.hidden = !w[i]; });
+    el.dataset.go = own && b.goto ? b.goto : !own && maxOff ? 'offers' : 'browse';
+    const pic = $('#ownPic'), vid = $('#reel');
+    pic.hidden = !b.image; if (b.image && pic.getAttribute('src') !== b.image) pic.src = b.image;
+    vid.hidden = !!b.image; el.classList.toggle('has-own', !!b.image);
+    if (b.image || matchMedia('(prefers-reduced-motion:reduce)').matches) vid.pause(); else { vid.muted = true; vid.play().catch(() => {}); }
+  }
+
   function renderHome() {
     const lv = live();
-    const maxOff = Math.max(0, ...lv.map(pct));
-    $('#banner').outerHTML = `<button class="banner" id="banner" ${maxOff ? 'data-offers' : 'data-view="browse"'}>
-      <span class="t1">${maxOff ? 'Up to ' + maxOff + '% off' : 'New &amp; used phones'}</span>
-      <span class="t2">${maxOff ? 'Our best prices on phones and accessories' : 'Prices listed. Order on WhatsApp.'}</span>
-      <span class="t3">${maxOff ? 'Shazain Offer' : 'Shazain Mobiles'}</span></button>`;
+    drawBanner(Math.max(0, ...lv.map(pct)));
     chipRow($('#cats'), true);
 
     const deals = lv.filter(pct).sort((a, b) => pct(b) - pct(a));
@@ -243,6 +257,10 @@
     $$('.view').forEach(v => { v.hidden = v.dataset.v !== view; });
     $$('.nav [data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === view));
     $('#fDot').hidden = !(st.brand || st.pta || st.sort !== 'new' || st.offers);
+    $$('.quick button').forEach(b => {
+      const on = view === 'browse' && !st.offers && (b.dataset.ptafilter ? st.pta === b.dataset.ptafilter : st.cat === b.dataset.cat);
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
+    });
   }
 
   function go(v, scroll = true) {
@@ -341,11 +359,23 @@
     if (o) { e.preventDefault(); if (dlg.open) dlg.close(); setTimeout(() => { location.hash = 'p-' + o.dataset.open; }, dlg.open ? 60 : 0); return; }
     const q = e.target.closest('[data-q]');
     if (q) { setQty(q.dataset.q, bagQty(q.dataset.q) + +q.dataset.d); return; }
+    const go2 = e.target.closest('#banner');
+    if (go2) {
+      const g = go2.dataset.go; Object.assign(st, { cat: '', brand: '', pta: '', offers: false, q: '' }); $('#q').value = '';
+      if (g === 'offers') { st.offers = true; setHash('browse'); }
+      else if (CAT_HASH[g]) { st.cat = g; setHash(CAT_HASH[g]); }
+      else if (g.startsWith('pta:')) { st.pta = g.slice(4); setHash('browse'); }
+      else setHash('browse');
+      return;
+    }
+    const lg = e.target.closest('.logo .wm');
+    if (lg) { lg.classList.remove('anim'); void lg.offsetWidth; lg.classList.add('anim'); }
     if (e.target.closest('[data-offers]')) { Object.assign(st, { cat: '', brand: '', pta: '', offers: true, q: '' }); $('#q').value = ''; setHash('browse'); return; }
     const c = e.target.closest('[data-cat]');
+    if (c && c.closest('.quick')) { st.pta = ''; st.q = ''; $('#q').value = ''; }
     if (c) { Object.assign(st, { cat: c.dataset.cat, brand: '', offers: false }); setHash(c.dataset.cat ? CAT_HASH[c.dataset.cat] : 'browse'); return; }
     const pf = e.target.closest('[data-ptafilter]');
-    if (pf) { Object.assign(st, { pta: pf.dataset.ptafilter, cat: '', brand: '', offers: false }); setHash('browse'); return; }
+    if (pf) { Object.assign(st, { pta: pf.dataset.ptafilter, cat: '', brand: '', offers: false, q: '' }); $('#q').value = ''; setHash('browse'); return; }
     const bc = e.target.closest('[data-brandchip]');
     if (bc) { Object.assign(st, { brand: bc.dataset.brandchip, cat: '', offers: false }); setHash('browse'); return; }
     const un = e.target.closest('[data-unset]');
@@ -382,23 +412,6 @@
     });
   }
 
-  /* PTA tax & status check (official WEBOC + PTA SMS 8484) */
-  const imeiIn = $('#imei'), ptaMsg = $('#ptaMsg'), smsBtn = $('#smsBtn');
-  const cleanImei = () => imeiIn.value.replace(/\D/g, '');
-  const luhn = d => { let s = 0; for (let i = 0; i < d.length; i++) { let n = +d[d.length - 1 - i]; if (i % 2) { n *= 2; if (n > 9) n -= 9; } s += n; } return s % 10 === 0; };
-  const say = (txt, c) => { ptaMsg.textContent = txt; ptaMsg.className = 'pta-msg' + (c ? ' ' + c : ''); };
-  imeiIn.addEventListener('input', () => {
-    const d = cleanImei().slice(0, 15);
-    if (imeiIn.value !== d) imeiIn.value = d;
-    smsBtn.href = 'sms:8484' + (d ? '?body=' + d : '');
-    if (!d) say('');
-    else if (d.length < 15) say(d.length + ' of 15 digits');
-    else say(luhn(d) ? 'Looks right. Tap the button below.' : 'Please check the number, one digit may be wrong.', luhn(d) ? 'ok' : 'bad');
-  });
-  smsBtn.addEventListener('click', e => {
-    if (cleanImei().length !== 15) { e.preventDefault(); say('Please type the full 15-digit IMEI first (dial *#06# to see it).', 'bad'); imeiIn.focus(); }
-  });
-  $('#ptaForm').addEventListener('submit', e => { e.preventDefault(); smsBtn.click(); });
 
   /* ---------- routing ---------- */
   const VIEWS = ['home', 'browse', 'saved', 'bag', 'shop'];

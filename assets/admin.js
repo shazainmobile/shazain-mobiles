@@ -84,7 +84,7 @@
     return JSON.parse(b64ToText(f.content));
   }
 
-  const imagesOf = s => new Set((s?.items || []).flatMap(i => i.images || []));
+  const imagesOf = s => new Set([...(s?.items || []).flatMap(i => i.images || []), ...(s?.banner?.image ? [s.banner.image] : [])]);
 
   /* Publishes the new store (and any new photos) as one GitHub commit */
   async function publish(next, message) {
@@ -172,15 +172,17 @@
     $$('#tabs button').forEach(b => {
       const t = b.dataset.tab;
       b.setAttribute('aria-selected', String(t === tab));
-      const label = { new: 'New phones', used: 'Used phones', acc: 'Accessories', shop: 'Shop details' }[t];
-      b.innerHTML = esc(label) + (t !== 'shop' ? `<span>${counts[t]}</span>` : '');
+      const label = { new: 'New phones', used: 'Used phones', acc: 'Accessories', banner: 'Offer banner', shop: 'Shop details' }[t];
+      b.innerHTML = esc(label) + (t in counts ? `<span>${counts[t]}</span>` : '');
     });
     const sold = store.items.filter(i => i.status === 'sold').length;
     $('#summary').textContent = `${store.items.length} items on the website${sold ? `, ${sold} marked sold` : ''}.`;
     $('#sampleNote').hidden = !store.items.some(i => i.sample);
 
     const isShop = tab === 'shop';
-    $('#listView').hidden = isShop; $('#shopForm').hidden = !isShop;
+    const isBanner = tab === 'banner';
+    $('#listView').hidden = isShop || isBanner; $('#shopForm').hidden = !isShop; $('#bannerForm').hidden = !isBanner; $('#addBar').hidden = isBanner || isShop;
+    if (isBanner) { fillBanner(); return; }
     if (isShop) { fillShopForm(); return; }
 
     const ql = q.toLowerCase();
@@ -250,7 +252,7 @@
   const toNum = v => Number(String(v || '').replace(/[^\d.]/g, '')) || 0;
 
   function openEditor(it) {
-    draft = it ? clone(it) : { cat: tab === 'shop' ? 'new' : tab, status: 'available', pta: 'approved', images: [], accType: 'charger' };
+    draft = it ? clone(it) : { cat: ['new', 'used', 'acc'].includes(tab) ? tab : 'new', status: 'available', pta: 'approved', images: [], accType: 'charger' };
     $('#edTitle').textContent = it ? 'Edit item' : 'Add item';
     form.reset();
     const f = form.elements;
@@ -344,6 +346,18 @@
     return 1;
   }
   const loadImg = src => new Promise((res, rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = () => rej(new Error('bad image')); img.src = src; });
+  /* Every photo is saved under 500 KB: keep the best quality that fits, and only then make it smaller. */
+  const MAX_BYTES = 480 * 1024;
+  const sizeOf = d => Math.floor((d.length - d.indexOf(',') - 1) * 3 / 4);
+  function underLimit(cv) {
+    for (;;) {
+      let out;
+      for (const q of [0.85, 0.8, 0.75, 0.7, 0.65]) { out = cv.toDataURL('image/jpeg', q); if (sizeOf(out) <= MAX_BYTES) return out; }
+      if (Math.max(cv.width, cv.height) < 500) return out;
+      const sm = document.createElement('canvas'); sm.width = Math.round(cv.width * 0.85); sm.height = Math.round(cv.height * 0.85);
+      const cx = sm.getContext('2d'); cx.imageSmoothingQuality = 'high'; cx.drawImage(cv, 0, 0, sm.width, sm.height); cv = sm;
+    }
+  }
   function toCanvas(src, w, h, rot = 0, flip = false) {
     const max = 1400, s = Math.min(1, max / Math.max(w, h));
     const dw = Math.round(w * s), dh = Math.round(h * s);
@@ -352,7 +366,7 @@
     const cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, cv.width, cv.height);
     cx.translate(cv.width / 2, cv.height / 2); cx.rotate(rot * Math.PI / 180); if (flip) cx.scale(-1, 1);
     cx.drawImage(src, -dw / 2, -dh / 2, dw, dh);
-    return cv.toDataURL('image/jpeg', 0.85);
+    return underLimit(cv);
   }
   async function shrink(file) {
     if (window.createImageBitmap) {
@@ -450,6 +464,57 @@
     if (!v.phone) v.phone = '+' + wa;
     const next = clone(store); next.shop = { ...next.shop, ...v };
     await commitStore(next, 'Update shop details', 'Shop details saved.');
+  });
+
+  /* ---------- offer banner ---------- */
+  const bnForm = $('#bannerForm'), bnPrev = $('#bnPrev');
+  let bnImage = '';
+  const BN = [
+    ['New Year Offer', 'New Year Offer', 'Special prices', 'New year, new phone. Limited stock.'],
+    ['Eid Sale', 'Eid Sale', 'Eid Mubarak', 'Special Eid prices on phones'],
+    ['Ramadan Offer', 'Ramadan Offer', 'Ramadan Mubarak', 'Special prices all month'],
+    ['14 August', '14 August Offer', 'Azadi Sale', 'Special prices this week'],
+    ['New stock', 'Just arrived', 'New stock', 'Fresh phones are in the shop now'],
+  ];
+  $('#bnChips').innerHTML = BN.map((b, i) => `<button type="button" data-bn="${i}">${esc(b[0])}</button>`).join('');
+  function drawBnPrev() {
+    const f = bnForm.elements, any = f.top.value.trim() || f.big.value.trim() || f.text.value.trim();
+    const w = any ? [f.top.value, f.text.value, f.big.value] : ['New & used phones', 'Prices listed. Order on WhatsApp.', 'Shazain Mobiles'];
+    ['b', 'span', 'strong'].forEach((q, i) => { bnPrev.querySelector(q).textContent = w[i].trim(); });
+    const pic = bnPrev.querySelector('img'), vid = bnPrev.querySelector('video');
+    pic.hidden = !bnImage; if (bnImage) pic.src = resolve(bnImage);
+    vid.hidden = !!bnImage; $('#bnNoPic').hidden = !bnImage;
+    if (!bnImage) vid.play().catch(() => {});
+  }
+  function fillBanner() {
+    const b = store.banner || {}, f = bnForm.elements;
+    f.top.value = b.top || ''; f.big.value = b.big || ''; f.text.value = b.text || ''; f.until.value = b.until || '';
+    f.goto.value = b.goto || 'browse'; bnImage = b.image || '';
+    drawBnPrev();
+  }
+  bnForm.addEventListener('input', drawBnPrev);
+  $('#bnChips').addEventListener('click', e => {
+    const c = e.target.closest('[data-bn]'); if (!c) return;
+    const b = BN[+c.dataset.bn], f = bnForm.elements;
+    f.top.value = b[1]; f.big.value = b[2]; f.text.value = b[3]; drawBnPrev();
+  });
+  $('#bnFile').addEventListener('change', async e => {
+    const file = e.target.files[0]; e.target.value = ''; if (!file) return;
+    try {
+      const dataUrl = await shrink(file), path = `images/banner-${Date.now().toString(36)}.jpg`;
+      preview.set(path, dataUrl); pending.set(path, dataUrl.split(',')[1]); bnImage = path; drawBnPrev();
+    } catch (err) { toast('This picture could not be read. Try a JPG or PNG photo.', true); }
+  });
+  $('#bnNoPic').addEventListener('click', () => { bnImage = ''; drawBnPrev(); });
+  bnForm.addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = bnForm.elements, v = { top: f.top.value.trim(), big: f.big.value.trim(), text: f.text.value.trim(), goto: f.goto.value, until: f.until.value, image: bnImage };
+    const next = clone(store); next.banner = v;
+    await commitStore(next, 'Update banner', 'Banner saved.');
+  });
+  $('#bnReset').addEventListener('click', async () => {
+    const next = clone(store); delete next.banner;
+    await commitStore(next, 'Banner back to normal', 'The banner is back to normal.');
   });
 
   /* ---------- settings ---------- */

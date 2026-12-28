@@ -309,10 +309,6 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .hd-top{display:flex;align-items:center;gap:14px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .logo .mark{width:46px;height:46px}
-.tagline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-top:10px;padding-left:0}
-.tagline button{border:0;background:none;padding:2px 0;font-size:14px;font-weight:500;color:#5C5C66;cursor:pointer;white-space:nowrap}
-.tagline button:hover{color:var(--r1)}
-.tagline button:not(:last-child)::after{content:"•";color:var(--r1);margin:0 9px}
 @media(min-width:721px){.loc{margin-left:6px}}
 @media(max-width:720px){
   .hd-top{flex-wrap:wrap}
@@ -320,9 +316,6 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
   .loc small{display:none}
   .loc span{font-size:14px;color:#5C5C66}
   .loc .chev{display:none}
-  .tagline{padding-left:0;margin-top:10px}
-  .tagline button{font-size:13px}
-  .tagline button:not(:last-child)::after{margin:0 7px}
 }
 @media(max-width:380px){.wm .w1{font-size:26px}.wm .w2{font-size:9px}.ib{width:42px;height:42px}}
 .hd svg.mark{stroke:none}
@@ -339,7 +332,6 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .pta-text .btn{width:100%}
 
 /* photo banners (pictures made with Higgsfield) */
-.banner{background:#C55E52 url(../images/site/hero-mix.jpg) 72% 50%/cover no-repeat;color:#fff;min-height:190px}
 .banner .t2{color:rgba(255,255,255,.92)}
 .banner .t1,.banner .t2,.banner .t3{text-shadow:0 1px 2px rgba(120,20,20,.25)}
 .acc-banner{display:flex;margin:22px 0 6px;background:#F7C9C9 url(../images/site/accessories.jpg) 80% 50%/cover no-repeat;color:#2a1416;text-shadow:none}
@@ -348,7 +340,6 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .acc-banner .t3{color:#E83A3A;font-size:18px}
 @media(max-width:480px){.banner{background-position:78% 50%}.acc-banner{background-position:86% 50%}.acc-banner .t2{max-width:50%}}
 @media(min-width:700px){
-  .banner{background:linear-gradient(90deg,#C55E52 0,#C55E52 26%,rgba(197,94,82,0) 46%),url(../images/site/hero-mix.jpg) right center/auto 150% no-repeat,#C55E52}
   .acc-banner{background:linear-gradient(90deg,#F1D2CE 0,#F1D2CE 50%,rgba(241,210,206,0) 72%),url(../images/site/accessories.jpg) right center/auto 160% no-repeat,#F2D4D0;min-height:210px}
 }
 
@@ -369,7 +360,6 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 @media(max-width:760px){.gal{aspect-ratio:1/1}}
 /* home banner: mixed devices on the right, fading softly into the red background */
 .banner{position:relative;overflow:hidden;background:linear-gradient(180deg,#B9594E,#D9ABA5)}
-.banner::after{content:"";position:absolute;inset:0;background:url(../images/site/hero-mix.jpg) right bottom/auto 96% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 30%);mask-image:linear-gradient(90deg,transparent 8%,#000 30%);pointer-events:none}
 .banner>*{position:relative;z-index:1}
 .banner .t1,.banner .t2,.banner .t3{max-width:50%}
 @media(max-width:480px){.banner .t1{font-size:15px;max-width:44%}.banner .t2{font-size:13px;max-width:44%}.banner .t3{font-size:21px;max-width:46%}}
@@ -377,15 +367,79 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 .badge.jv{background:#ECEBFF;color:#3E33B5}
 
 /* Credit */
-.foot .dev{margin-top:26px;padding:30px 0 14px;border-top:1px solid var(--line);text-align:center}
+.foot .dev{margin-top:16px;padding:16px 0 8px;border-top:1px solid var(--line);text-align:center}
 .foot .dev p{color:var(--muted);margin:0;transition:opacity .5s,transform .5s}
-.foot .dev a{position:relative;display:block;width:min(250px,72vw);margin:16px auto 0}
+.foot .dev a{position:relative;display:block;width:120px;margin:8px auto 0;padding:4px 0}
+.foot .dev p{font-size:13px}
 .foot .dev img{display:block;width:100%;height:auto}
 .foot .dm{clip-path:inset(-20% 76% -20% -20%);transform-origin:10.6% 50%;transition:transform .8s cubic-bezier(.2,1.3,.4,1) .15s,opacity .3s .15s}
-.foot .dw{position:absolute;inset:0;clip-path:inset(0 0 0 24%);transition:clip-path .9s cubic-bezier(.6,0,.2,1) .55s,transform .9s cubic-bezier(.2,.8,.2,1) .55s}
+.foot .dw{position:absolute;left:0;top:4px;clip-path:inset(0 0 0 24%);transition:clip-path .9s cubic-bezier(.6,0,.2,1) .55s,transform .9s cubic-bezier(.2,.8,.2,1) .55s}
 .foot .wait p{opacity:0;transform:translateY(8px)}
 .foot .wait .dm{opacity:0;transform:scale(.3) rotate(-90deg)}
 .foot .wait .dw{clip-path:inset(0 76% 0 24%);transform:translateX(-10px)}
 .foot .wait :is(p,.dm,.dw){transition:none}
 @media(hover:hover){.foot .dev:not(.wait) a:hover .dm{transform:rotate(90deg);transition:transform .6s cubic-bezier(.3,1.3,.5,1)}}
 @media(prefers-reduced-motion:reduce){.foot .dev :is(p,img),.foot .dev a:hover .dm{transition:none!important;transform:none!important;opacity:1!important}.foot .wait .dw{clip-path:inset(0 0 0 24%)!important}}
+
+/* quick buttons: what the shop sells + PTA type */
+.quick{display:grid;gap:10px;margin-top:14px}
+.qk-cat,.qk-pta{display:grid;gap:8px}
+.qk-cat{grid-template-columns:repeat(3,1fr)}
+.qk-pta{grid-template-columns:repeat(4,1fr)}
+.quick button{min-width:0;border:1.5px solid transparent;border-radius:16px;padding:8px 4px;min-height:48px;font-size:16px;font-weight:600;line-height:1.15;cursor:pointer;white-space:nowrap;text-align:center}
+.quick b{display:block;font-weight:700}
+.quick small{display:block;font-size:12.5px;font-weight:500;margin-top:2px}
+.qk-cat button{background:#222226;color:#fff}
+.qk-pta button{min-height:56px}
+.q-pta{background:#E1F5E9;color:#0F6637;border-color:#9FD9B7!important}
+.q-npta{background:#FFE4E4;color:#A91D1D;border-color:#FFB3B3!important}
+.q-jv{background:#E9E7FF;color:#3A2FAE;border-color:#BDB7FA!important}
+.q-cpid{background:#FFEFD6;color:#7D4900;border-color:#F3CC8C!important}
+.quick button.on{background:#D93030;border-color:#D93030!important;color:#fff}
+@media(hover:hover){.quick button:hover{filter:brightness(.96)}.qk-cat button:hover{filter:brightness(1.35)}}
+@media(max-width:480px){.quick{gap:8px}.quick button{font-size:14px}.quick small{font-size:12px}}
+@media(max-width:350px){.quick button{font-size:13px}.quick small{font-size:11px}.qk-cat,.qk-pta{gap:6px}}
+@media(min-width:900px){.quick{grid-template-columns:3fr 4fr;gap:8px}.qk-cat button{min-height:56px}}
+
+/* PTA tax check: dark card, red button, small scan animation */
+.ptapromo{position:relative;background:#222226;color:#fff;gap:14px}
+.ptapromo b{font-size:19px;font-weight:700;line-height:1.2}
+.ptapromo small{color:#D0D0D6;font-size:14px;margin-top:3px}
+.ptapromo .pp-ic{position:relative;overflow:hidden;flex:none;width:56px;height:56px;border-radius:16px;background:#fff;color:var(--r1);display:grid;place-items:center}
+.ptapromo .pp-ic svg{width:32px;height:32px;stroke-width:2}
+.pp-tx{min-width:0;flex:1}
+.pp-go{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#D93030;color:#fff;font-size:16px;font-weight:700;border-radius:999px;padding:13px 20px;white-space:nowrap}
+.ptapromo .pp-go svg{width:20px;height:20px;stroke-width:2.4;animation:ppnudge 1.6s ease-in-out infinite}
+.scan{position:absolute;left:8px;right:8px;top:9px;height:3px;border-radius:2px;background:var(--r1);animation:ppscan 2.2s ease-in-out infinite}
+@keyframes ppscan{0%,100%{transform:translateY(0)}50%{transform:translateY(35px)}}
+@keyframes ppnudge{0%,60%,100%{transform:none}30%{transform:translateX(5px)}}
+@media(max-width:560px),(min-width:821px) and (max-width:1300px){.ptapromo{flex-wrap:wrap;align-content:center;padding:16px}.pp-go{flex:1 0 100%}}
+@media(max-width:350px){.ptapromo b{font-size:17px}.ptapromo small{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.scan{display:none}}
+/* the two buttons inside the PTA check */
+.card.pta .btn-r{background:#D93030;font-size:18px;font-weight:700;min-height:58px}
+.pta-opt span b{display:inline;font-size:inherit}
+
+/* logo animation: letters rise, the phone drops onto the i, then rings now and then */
+.wm .w1 i{font-style:normal;display:inline-block}
+.wm.anim .w1 i{animation:wmUp .5s cubic-bezier(.2,1.2,.4,1) calc(var(--n)*70ms) both}
+.wm .ph{transform-origin:50% 100%}
+.wm.anim .ph{animation:wmDrop .75s cubic-bezier(.3,0,.5,1) .55s both,wmRing 6s ease-in-out 2.2s infinite}
+.wm.anim .w2{animation:wmIn .6s ease-out .9s both}
+@keyframes wmUp{from{opacity:0;transform:translateY(60%)}}
+@keyframes wmDrop{0%{opacity:0;transform:translate(-50%,-190%) rotate(-25deg)}55%{opacity:1;transform:translate(-50%,0) rotate(0)}72%{transform:translate(-50%,-38%) rotate(8deg)}100%{opacity:1;transform:translate(-50%,0)}}
+@keyframes wmRing{0%,14%,100%{transform:translate(-50%,0)}2%,6%,10%{transform:translate(-50%,0) rotate(-14deg)}4%,8%,12%{transform:translate(-50%,0) rotate(14deg)}}
+@keyframes wmIn{from{opacity:0;transform:translateY(-6px)}}
+
+/* announcement line from the admin panel */
+.notice{margin:0 0 14px;background:#D93030;color:#fff;font-weight:600;font-size:15px;text-align:center;padding:10px 16px;border-radius:14px}
+/* home banner: silent looping video, words come from the admin panel */
+.banner{position:relative;overflow:hidden;background:linear-gradient(180deg,#B9594E,#D9ABA5);color:#fff;min-height:190px;isolation:isolate}
+.banner .reel,.banner .own{position:absolute;z-index:0;right:0;bottom:0;height:100%;width:auto;aspect-ratio:16/9;max-width:none;object-fit:cover;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.banner .reel::-webkit-media-controls,.banner .reel::-webkit-media-controls-start-playback-button{display:none!important}
+.banner [hidden]{display:none}
+.banner .own{aspect-ratio:auto;width:56%;object-fit:cover}
+.banner .t3{line-height:1.2}
+@media(max-width:350px){.banner .reel{right:-32px}}
+@media(min-width:700px){.banner{min-height:230px}.banner .t1{font-size:19px}.banner .t2{font-size:16px;max-width:40%}.banner .t3{font-size:30px;max-width:42%}}
+.card.pta.one{display:block}

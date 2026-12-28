@@ -298,3 +298,25 @@ body,button,input,textarea,select{font-family:Outfit,system-ui,sans-serif}
 .head::after{-webkit-mask-image:linear-gradient(270deg,#000 0,#000 220px,transparent 345px);mask-image:linear-gradient(270deg,#000 0,#000 220px,transparent 345px)}
 @media(max-width:700px){.head::after{-webkit-mask-image:linear-gradient(270deg,#000 0,#000 150px,transparent 235px);mask-image:linear-gradient(270deg,#000 0,#000 150px,transparent 235px)}.main{padding-bottom:120px}}
 .head{flex-direction:column;align-items:flex-start;justify-content:center;gap:16px}
+
+/* logo animation: letters rise, the phone drops onto the i, then rings now and then */
+.wm .w1 i{font-style:normal;display:inline-block}
+.wm.anim .w1 i{animation:wmUp .5s cubic-bezier(.2,1.2,.4,1) calc(var(--n)*70ms) both}
+.wm .ph{transform-origin:50% 100%}
+.wm.anim .ph{animation:wmDrop .75s cubic-bezier(.3,0,.5,1) .55s both,wmRing 6s ease-in-out 2.2s infinite}
+.wm.anim .w2{animation:wmIn .6s ease-out .9s both}
+@keyframes wmUp{from{opacity:0;transform:translateY(60%)}}
+@keyframes wmDrop{0%{opacity:0;transform:translate(-50%,-190%) rotate(-25deg)}55%{opacity:1;transform:translate(-50%,0) rotate(0)}72%{transform:translate(-50%,-38%) rotate(8deg)}100%{opacity:1;transform:translate(-50%,0)}}
+@keyframes wmRing{0%,14%,100%{transform:translate(-50%,0)}2%,6%,10%{transform:translate(-50%,0) rotate(-14deg)}4%,8%,12%{transform:translate(-50%,0) rotate(14deg)}}
+@keyframes wmIn{from{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.wm.anim *{animation:none!important}}
+/* offer banner page */
+.bn-prev{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;min-height:190px;padding:22px 24px;display:flex;flex-direction:column;justify-content:center;color:#fff;background:linear-gradient(180deg,#B9594E,#D9ABA5);max-width:560px}
+.bn-prev video,.bn-prev img{position:absolute;z-index:-1;right:0;bottom:0;height:100%;aspect-ratio:16/9;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.bn-prev img{aspect-ratio:auto;width:56%}.bn-prev [hidden]{display:none}
+.bn-prev b{font-size:15px;font-weight:600;max-width:44%}.bn-prev span{font-size:13px;max-width:44%;margin:2px 0 10px}.bn-prev strong{font-size:21px;font-weight:600;line-height:1.2;max-width:46%}
+.bn-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bn-chips button{border:1.5px solid #FFB3B3;background:#fff;color:#A91D1D;border-radius:999px;min-height:44px;padding:0 18px;font-size:15px;font-weight:600;cursor:pointer}
+.bn-pic{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.bn-pic b{flex-basis:100%;font-weight:600}.bn-pic small{font-weight:400;color:var(--muted)}
+#bannerForm .form-foot{display:flex;flex-wrap:wrap;gap:10px}
+#bannerForm .seg input:not(:checked)+span,#bannerForm .btn-soft,#bannerForm .btn-ghost{background:#fff;box-shadow:0 0 0 1.5px #D5D5DB inset}
