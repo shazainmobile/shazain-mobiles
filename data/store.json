@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1061,
+  "nextCode": 1062,
   "items": [
+    {
+      "id": "my7544gizpgg",
+      "code": "SM-1061",
+      "cat": "used",
+      "brand": "Google",
+      "name": "PIXEL 8 PRO",
+      "price": 120000,
+      "oldPrice": 0,
+      "short": "ORIGNAL PTA FREAH USE ALL OK",
+      "desc": "",
+      "images": [
+        "images/item-my751k25220.jpg",
+        "images/item-my751vqfqao.jpg",
+        "images/item-my751zghkcj.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-28",
+      "storage": "12/256",
+      "color": "Titanium & Blue",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Phone only"
+    },
     {
       "id": "my74ynhhqyul",
       "code": "SM-1060",
