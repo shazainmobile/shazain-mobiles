@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1060,
+  "nextCode": 1061,
   "items": [
+    {
+      "id": "my74ynhhqyul",
+      "code": "SM-1060",
+      "cat": "new",
+      "brand": "Tecno",
+      "name": "Spark 50",
+      "price": 58000,
+      "oldPrice": 0,
+      "short": "Non Active",
+      "desc": "",
+      "images": [
+        "images/item-my74y17ofpw.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-28",
+      "storage": "6GB / 128GB",
+      "color": "All",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my5ra5hikvr3",
       "code": "SM-1059",
