@@ -28,8 +28,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/ui.css?v=20261228e">
-<link rel="stylesheet" href="assets/site.css?v=20261228e">
+<link rel="stylesheet" href="assets/ui.css?v=20261229b">
+<link rel="stylesheet" href="assets/site.css?v=20261229b">
 </head>
 <body>
 <div class="app" id="top">
@@ -81,7 +81,7 @@
     <section class="view" data-v="home">
       <div class="hero">
         <button class="banner" id="banner">
-          <video class="reel" id="reel" muted loop autoplay playsinline disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true" preload="auto" poster="images/site/hero-mix.jpg"><source src="images/site/banner.mp4" type="video/mp4"></video>
+          <picture><source srcset="images/site/banner.avif" type="image/avif"><img class="reel" id="reel" src="images/site/banner.webp" alt="" fetchpriority="high" draggable="false"></picture>
           <img class="own" id="ownPic" alt="" hidden>
           <span class="t1"></span><span class="t2"></span><span class="t3"></span>
         </button>
@@ -203,7 +203,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/common.js?v=20261228e"></script>
-<script src="assets/site.js?v=20261228e"></script>
+<script src="assets/common.js?v=20261229b"></script>
+<script src="assets/site.js?v=20261229b"></script>
 </body>
 </html>
