@@ -481,10 +481,9 @@
     const f = bnForm.elements, any = f.top.value.trim() || f.big.value.trim() || f.text.value.trim();
     const w = any ? [f.top.value, f.text.value, f.big.value] : ['New & used phones', 'Prices listed. Order on WhatsApp.', 'Shazain Mobiles'];
     ['b', 'span', 'strong'].forEach((q, i) => { bnPrev.querySelector(q).textContent = w[i].trim(); });
-    const pic = bnPrev.querySelector('img'), vid = bnPrev.querySelector('video');
+    const pic = bnPrev.querySelector('.own'), vid = bnPrev.querySelector('.reel');
     pic.hidden = !bnImage; if (bnImage) pic.src = resolve(bnImage);
     vid.hidden = !!bnImage; $('#bnNoPic').hidden = !bnImage;
-    if (!bnImage) vid.play().catch(() => {});
   }
   function fillBanner() {
     const b = store.banner || {}, f = bnForm.elements;

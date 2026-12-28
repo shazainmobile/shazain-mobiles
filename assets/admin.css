@@ -312,11 +312,12 @@ body,button,input,textarea,select{font-family:Outfit,system-ui,sans-serif}
 @media(prefers-reduced-motion:reduce){.wm.anim *{animation:none!important}}
 /* offer banner page */
 .bn-prev{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;min-height:190px;padding:22px 24px;display:flex;flex-direction:column;justify-content:center;color:#fff;background:linear-gradient(180deg,#B9594E,#D9ABA5);max-width:560px}
-.bn-prev video,.bn-prev img{position:absolute;z-index:-1;right:0;bottom:0;height:100%;aspect-ratio:16/9;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
-.bn-prev img{aspect-ratio:auto;width:56%}.bn-prev [hidden]{display:none}
+.bn-prev img{position:absolute;z-index:-1;right:0;bottom:0;height:100%;aspect-ratio:16/9;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.bn-prev .own{aspect-ratio:auto;width:56%}.bn-prev [hidden]{display:none}
 .bn-prev b{font-size:15px;font-weight:600;max-width:44%}.bn-prev span{font-size:13px;max-width:44%;margin:2px 0 10px}.bn-prev strong{font-size:21px;font-weight:600;line-height:1.2;max-width:46%}
 .bn-chips{display:flex;flex-wrap:wrap;gap:8px}
 .bn-chips button{border:1.5px solid #FFB3B3;background:#fff;color:#A91D1D;border-radius:999px;min-height:44px;padding:0 18px;font-size:15px;font-weight:600;cursor:pointer}
 .bn-pic{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.bn-pic b{flex-basis:100%;font-weight:600}.bn-pic small{font-weight:400;color:var(--muted)}
 #bannerForm .form-foot{display:flex;flex-wrap:wrap;gap:10px}
 #bannerForm .seg input:not(:checked)+span,#bannerForm .btn-soft,#bannerForm .btn-ghost{background:#fff;box-shadow:0 0 0 1.5px #D5D5DB inset}
+.bn-prev picture{display:contents}

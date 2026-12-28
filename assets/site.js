@@ -163,7 +163,6 @@
     const pic = $('#ownPic'), vid = $('#reel');
     pic.hidden = !b.image; if (b.image && pic.getAttribute('src') !== b.image) pic.src = b.image;
     vid.hidden = !!b.image; el.classList.toggle('has-own', !!b.image);
-    if (b.image || matchMedia('(prefers-reduced-motion:reduce)').matches) vid.pause(); else { vid.muted = true; vid.play().catch(() => {}); }
   }
 
   function renderHome() {

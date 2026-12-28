@@ -436,10 +436,15 @@ dialog.pd{width:min(980px,calc(100% - 24px))}
 /* home banner: silent looping video, words come from the admin panel */
 .banner{position:relative;overflow:hidden;background:linear-gradient(180deg,#B9594E,#D9ABA5);color:#fff;min-height:190px;isolation:isolate}
 .banner .reel,.banner .own{position:absolute;z-index:0;right:0;bottom:0;height:100%;width:auto;aspect-ratio:16/9;max-width:none;object-fit:cover;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
-.banner .reel::-webkit-media-controls,.banner .reel::-webkit-media-controls-start-playback-button{display:none!important}
 .banner [hidden]{display:none}
 .banner .own{aspect-ratio:auto;width:56%;object-fit:cover}
 .banner .t3{line-height:1.2}
 @media(max-width:350px){.banner .reel{right:-32px}}
 @media(min-width:700px){.banner{min-height:230px}.banner .t1{font-size:19px}.banner .t2{font-size:16px;max-width:40%}.banner .t3{font-size:30px;max-width:42%}}
 .card.pta.one{display:block}
+.banner .reel{background:url(../images/site/hero-mix.jpg) center/cover}
+/* small Dailwind credit */
+.foot .dev{margin-top:12px;padding:12px 0 4px}
+.foot .dev p{font-size:11px}
+.foot .dev a{width:84px;margin-top:4px}
+.banner picture{display:contents}
