@@ -28,17 +28,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/ui.css?v=20261224c">
-<link rel="stylesheet" href="assets/site.css?v=20261225a">
+<link rel="stylesheet" href="assets/ui.css?v=20261228e">
+<link rel="stylesheet" href="assets/site.css?v=20261228e">
 </head>
 <body>
 <div class="app" id="top">
+
+  <p class="notice" id="notice" hidden></p>
 
   <!-- Header -->
   <header class="hd">
     <div class="hd-top">
       <a class="logo" href="#home" aria-label="Shazain Mobiles home">
-        <span class="wm"><span class="w1">Shaza<span class="ii">ı<svg class="ph" viewBox="0 0 10 17" aria-hidden="true"><rect width="10" height="17" rx="2.2" fill="#FF4B4B"/><rect x="3.2" y="1.3" width="3.6" height=".9" rx=".45" fill="#fff"/><rect x="3.2" y="14.8" width="3.6" height=".9" rx=".45" fill="#fff"/></svg></span>n</span><span class="w2">MOBILES</span></span>
+        <span class="wm anim"><span class="w1"><i style="--n:0">S</i><i style="--n:1">h</i><i style="--n:2">a</i><i style="--n:3">z</i><i style="--n:4">a</i><span class="ii"><i style="--n:5">ı</i><svg class="ph" viewBox="0 0 10 17" aria-hidden="true"><rect width="10" height="17" rx="2.2" fill="#FF4B4B"/><rect x="3.2" y="1.3" width="3.6" height=".9" rx=".45" fill="#fff"/><rect x="3.2" y="14.8" width="3.6" height=".9" rx=".45" fill="#fff"/></svg></span><i style="--n:6">n</i></span><span class="w2">MOBILES</span></span>
       </a>
       <a class="loc" href="#shop">
         <small>Visit us at</small>
@@ -49,13 +51,18 @@
         <a class="ib" data-wa href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 0-6.9 12.1L4 20l4-1.1A8 8 0 1 0 12 4z"/></svg><span class="ping"></span></a>
       </div>
     </div>
-    <nav class="tagline" aria-label="What we sell">
-      <button data-cat="new">New Phones</button>
-      <button data-cat="used">Used Phones</button>
-      <button data-cat="acc">Accessories</button>
-      <button data-ptafilter="approved">PTA Approved Phones</button>
-      <button data-ptafilter="non-pta">Non-PTA Phones</button>
-        <button data-ptafilter="jv">JV iPhones</button>
+    <nav class="quick" aria-label="Choose what to see">
+      <div class="qk-cat">
+        <button data-cat="new">New Phones</button>
+        <button data-cat="used">Used Phones</button>
+        <button data-cat="acc">Accessories</button>
+      </div>
+      <div class="qk-pta">
+        <button class="q-pta" data-ptafilter="approved"><b>PTA</b><small>Approved</small></button>
+        <button class="q-npta" data-ptafilter="non-pta"><b>Non-PTA</b><small>Phones</small></button>
+        <button class="q-jv" data-ptafilter="jv"><b>JV</b><small>iPhones</small></button>
+        <button class="q-cpid" data-ptafilter="cpid"><b>CPID</b><small>Approved</small></button>
+      </div>
     </nav>
   </header>
 
@@ -73,11 +80,15 @@
     <!-- HOME -->
     <section class="view" data-v="home">
       <div class="hero">
-        <div class="banner" id="banner"></div>
-        <a class="ptapromo" href="#shop" data-goto-pta>
-          <span class="pp-ic"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10 12l1.6 1.6L14.5 10.5"/></svg></span>
-          <span><b>Check PTA tax &amp; status</b><small>Official WEBOC &amp; PTA check by IMEI</small></span>
-          <svg class="arr" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+        <button class="banner" id="banner">
+          <video class="reel" id="reel" muted loop autoplay playsinline disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true" preload="auto" poster="images/site/hero-mix.jpg"><source src="images/site/banner.mp4" type="video/mp4"></video>
+          <img class="own" id="ownPic" alt="" hidden>
+          <span class="t1"></span><span class="t2"></span><span class="t3"></span>
+        </button>
+        <a class="ptapromo" href="https://www.weboc.gov.pk/Shared/MobileDeviceDutyInformation.aspx" target="_blank" rel="noopener">
+          <span class="pp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10 12l1.6 1.6L14.5 10.5"/></svg><i class="scan"></i></span>
+          <span class="pp-tx"><b>Check PTA tax</b><small>Official WEBOC site. Dial *#06# to see your IMEI.</small></span>
+          <span class="pp-go">Check now<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
       </div>
 
@@ -141,27 +152,12 @@
         </div>
       </div>
 
-      <div class="card pta" id="pta">
+      <div class="card pta one" id="pta">
         <div class="pta-text">
-          <h2>Check PTA tax &amp; status</h2>
-          <p>Check any phone on the government's own services before you buy. Dial <b>*#06#</b> on the phone to see its 15-digit IMEI number.</p>
-          <div class="pta-opt">
-            <span class="num">1</span>
-            <div><b>PTA tax (official duty)</b><span>Opens Pakistan Customs' WEBOC page. Type the IMEI there once and tap <b>Search</b>.</span></div>
-          </div>
-          <a class="btn btn-r" id="webocBtn" href="https://www.weboc.gov.pk/Shared/MobileDeviceDutyInformation.aspx" target="_blank" rel="noopener">Check PTA tax on WEBOC</a>
+          <h2>Check PTA tax</h2>
+          <p>Dial <b>*#06#</b> on the phone to see its 15-digit IMEI number. Then tap the button, type the IMEI on the official WEBOC page and tap <b>Search</b>.</p>
+          <a class="btn btn-r" id="webocBtn" href="https://www.weboc.gov.pk/Shared/MobileDeviceDutyInformation.aspx" target="_blank" rel="noopener">Check now</a>
         </div>
-        <form class="pta-form" id="ptaForm" novalidate>
-          <div class="pta-opt">
-            <span class="num">2</span>
-            <div><b>PTA status (registered or not)</b><span>Type the IMEI here. Your SMS app opens with the message ready to send to 8484.</span></div>
-          </div>
-          <label for="imei">IMEI number</label>
-          <input id="imei" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="e.g. 356789012345678">
-          <p class="pta-msg" id="ptaMsg" role="status"></p>
-          <a class="btn btn-r" id="smsBtn" href="sms:8484">Send to 8484 by SMS</a>
-          <p class="note">WEBOC is Pakistan Customs' official site and does not let other websites fill in its box, so the IMEI is typed there. SMS 8484 is PTA's own service.</p>
-        </form>
       </div>
 
       <div class="sh"><h2>How buying works</h2></div>
@@ -207,7 +203,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/common.js?v=20261224c"></script>
-<script src="assets/site.js?v=20261225a"></script>
+<script src="assets/common.js?v=20261228e"></script>
+<script src="assets/site.js?v=20261228e"></script>
 </body>
 </html>

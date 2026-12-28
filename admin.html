@@ -16,15 +16,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/ui.css?v=20261224c">
-<link rel="stylesheet" href="assets/admin.css?v=20261224c">
+<link rel="stylesheet" href="assets/ui.css?v=20261228e">
+<link rel="stylesheet" href="assets/admin.css?v=20261228e">
 </head>
 <body>
 
 <!-- First-time setup -->
 <section id="setup" class="setup" hidden>
   <div class="setup-card">
-    <div class="logo"><span class="wm"><span class="w1">Shaza<span class="ii">ı<svg class="ph" viewBox="0 0 10 17" aria-hidden="true"><rect width="10" height="17" rx="2.2" fill="#FF4B4B"/><rect x="3.2" y="1.3" width="3.6" height=".9" rx=".45" fill="#fff"/><rect x="3.2" y="14.8" width="3.6" height=".9" rx=".45" fill="#fff"/></svg></span>n</span><span class="w2">MOBILES</span></span><span class="logo-c">Admin</span></div>
+    <div class="logo"><span class="wm anim"><span class="w1"><i style="--n:0">S</i><i style="--n:1">h</i><i style="--n:2">a</i><i style="--n:3">z</i><i style="--n:4">a</i><span class="ii"><i style="--n:5">ı</i><svg class="ph" viewBox="0 0 10 17" aria-hidden="true"><rect width="10" height="17" rx="2.2" fill="#FF4B4B"/><rect x="3.2" y="1.3" width="3.6" height=".9" rx=".45" fill="#fff"/><rect x="3.2" y="14.8" width="3.6" height=".9" rx=".45" fill="#fff"/></svg></span><i style="--n:6">n</i></span><span class="w2">MOBILES</span></span><span class="logo-c">Admin</span></div>
     <h1><span class="o">Connect</span> this device</h1>
     <p>Do this once on each phone or computer. After that, just open this page and add your phones.</p>
     <p class="err" id="setupErr" hidden></p>
@@ -53,7 +53,7 @@
 <!-- Main panel -->
 <div id="app" class="frame" hidden>
   <header class="top">
-    <div class="logo"><span class="wm"><span class="w1">Shaza<span class="ii">ı<svg class="ph" viewBox="0 0 10 17" aria-hidden="true"><rect width="10" height="17" rx="2.2" fill="#FF4B4B"/><rect x="3.2" y="1.3" width="3.6" height=".9" rx=".45" fill="#fff"/><rect x="3.2" y="14.8" width="3.6" height=".9" rx=".45" fill="#fff"/></svg></span>n</span><span class="w2">MOBILES</span></span><span class="logo-c">Admin</span></div>
+    <div class="logo"><span class="wm anim"><span class="w1"><i style="--n:0">S</i><i style="--n:1">h</i><i style="--n:2">a</i><i style="--n:3">z</i><i style="--n:4">a</i><span class="ii"><i style="--n:5">ı</i><svg class="ph" viewBox="0 0 10 17" aria-hidden="true"><rect width="10" height="17" rx="2.2" fill="#FF4B4B"/><rect x="3.2" y="1.3" width="3.6" height=".9" rx=".45" fill="#fff"/><rect x="3.2" y="14.8" width="3.6" height=".9" rx=".45" fill="#fff"/></svg></span><i style="--n:6">n</i></span><span class="w2">MOBILES</span></span><span class="logo-c">Admin</span></div>
     <span class="status" id="connPill">Connected</span>
     <a class="btn btn-soft btn-sm" href="./" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="hide-s">View website</span></a>
     <button class="btn btn-soft btn-sm" id="settingsBtn" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="hide-s">Settings</span></button>
@@ -79,6 +79,7 @@
       <button role="tab" data-tab="new">New phones</button>
       <button role="tab" data-tab="used">Used phones</button>
       <button role="tab" data-tab="acc">Accessories</button>
+      <button role="tab" data-tab="banner">Offer banner</button>
       <button role="tab" data-tab="shop">Shop details</button>
     </div>
 
@@ -86,6 +87,29 @@
       <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="q" type="search" placeholder="Search your items" aria-label="Search your items"></label>
       <ul class="rows" id="rows"></ul>
     </div>
+
+    <form id="bannerForm" class="shop-form" hidden novalidate>
+      <p class="sub">These words show on the big moving banner on the home page. Tap a ready-made offer or write your own.</p>
+      <div class="bn-prev" id="bnPrev" aria-label="Preview"><video muted loop autoplay playsinline tabindex="-1" aria-hidden="true" preload="metadata" poster="images/site/hero-mix.jpg"><source src="images/site/banner.mp4" type="video/mp4"></video><img alt="" hidden><b></b><span></span><strong></strong></div>
+      <div class="bn-chips" id="bnChips"></div>
+      <label>Small line on top<input name="top" maxlength="32" placeholder="New Year Offer"></label>
+      <label>Big line<input name="big" maxlength="28" placeholder="Up to 20% off"></label>
+      <label>Description<input name="text" maxlength="60" placeholder="On all used phones this week"></label>
+      <fieldset class="seg wrap"><legend>When a customer taps the banner, open</legend>
+        <label><input type="radio" name="goto" value="browse" checked><span>All items</span></label>
+        <label><input type="radio" name="goto" value="new"><span>New phones</span></label>
+        <label><input type="radio" name="goto" value="used"><span>Used phones</span></label>
+        <label><input type="radio" name="goto" value="acc"><span>Accessories</span></label>
+        <label><input type="radio" name="goto" value="offers"><span>Items on offer</span></label>
+        <label><input type="radio" name="goto" value="pta:approved"><span>PTA approved</span></label>
+        <label><input type="radio" name="goto" value="pta:non-pta"><span>Non-PTA</span></label>
+      </fieldset>
+      <label>Last day of the offer <small>Optional. After this day the banner goes back to normal by itself.</small><input name="until" type="date"></label>
+      <div class="bn-pic"><b>Your own picture <small>Optional. It shows in place of the video.</small></b>
+        <label class="btn btn-soft">Choose picture<input type="file" id="bnFile" accept="image/*" hidden></label>
+        <button type="button" class="btn btn-ghost" id="bnNoPic" hidden>Use the video again</button></div>
+      <div class="form-foot"><button class="btn btn-main btn-big" type="submit">Save banner</button><button class="btn btn-soft btn-big" type="button" id="bnReset">Back to normal banner</button></div>
+    </form>
 
     <form id="shopForm" class="shop-form" hidden novalidate>
       <p class="sub">These details show on the website: contact buttons, map and footer.</p>
@@ -95,7 +119,7 @@
       <label>Shop address<input name="address"></label>
       <label>Google Maps link <small>Optional. Open your shop in Google Maps, tap Share, copy the link and paste it here.</small><input name="mapLink" inputmode="url" placeholder="https://maps.app.goo.gl/…"></label>
       <label>Opening hours <small>Optional, e.g. Every day, 12 pm to 11 pm</small><input name="hours"></label>
-      <label>Announcement <small>Optional, e.g. New iPhone stock arrived</small><input name="notice"></label>
+      <label>Announcement <small>Optional. A red line at the top of the website, e.g. New iPhone stock arrived</small><input name="notice"></label>
       <div class="form-foot"><button class="btn btn-main btn-big" type="submit">Save shop details</button></div>
     </form>
   </main>
@@ -127,7 +151,7 @@
           <input type="file" id="phInput" accept="image/*" multiple>
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>
           <b>Tap to add photos</b>
-          <small>Take a picture or choose from gallery. You can add several. They are made smaller automatically.</small>
+          <small>Take a picture or choose from gallery. You can add several. Each photo is made smaller than 500 KB automatically.</small>
         </label>
         <div class="ph-list" id="phList"></div>
         <p class="photo-tip">If a photo is sideways, tap <b>↻</b> on it to turn it. The first photo is shown on the website card.</p>
@@ -212,7 +236,7 @@
 <div class="busy" id="busy" hidden><div><span class="spin"></span><b id="busyText">Saving…</b><small>Please keep this page open.</small></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/common.js?v=20261224c"></script>
-<script src="assets/admin.js?v=20261224c"></script>
+<script src="assets/common.js?v=20261228e"></script>
+<script src="assets/admin.js?v=20261228e"></script>
 </body>
 </html>
