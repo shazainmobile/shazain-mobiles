@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1070,
+  "nextCode": 1071,
   "items": [
+    {
+      "id": "mya79dqvxxxk",
+      "code": "SM-1070",
+      "cat": "acc",
+      "brand": "Apple",
+      "name": "RONIN R2025 USB TO IPHONE",
+      "price": 550,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya76s0ad69.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "mya62ffbjkqf",
       "code": "SM-1069",
