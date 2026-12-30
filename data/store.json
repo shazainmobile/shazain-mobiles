@@ -8,8 +8,27 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1084,
+  "nextCode": 1085,
   "items": [
+    {
+      "id": "mya8sgcblzwm",
+      "code": "SM-1084",
+      "cat": "acc",
+      "brand": "Samsung Charger",
+      "name": "20Watt super fast and CtoC cable",
+      "price": 1100,
+      "oldPrice": 0,
+      "short": "1st copy charger",
+      "desc": "",
+      "images": [
+        "images/samsung-charger-20watt-super-fast-and-ct-mya8s2gjbew.jpg",
+        "images/samsung-charger-20watt-super-fast-and-ct-mya8s72x96m.jpg",
+        "images/samsung-charger-20watt-super-fast-and-ct-mya8sdr9h44.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya8mjcc6h92",
       "code": "SM-1083",
