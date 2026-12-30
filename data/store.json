@@ -8,8 +8,26 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1091,
+  "nextCode": 1092,
   "items": [
+    {
+      "id": "mya9s8tci5he",
+      "code": "SM-1091",
+      "cat": "acc",
+      "brand": "STEEL TABLE STAND",
+      "name": "Folding Steel stand",
+      "price": 700,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya9rcmxo01.jpg",
+        "images/item-mya9rli386t.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "other"
+    },
     {
       "id": "mya9o3rnn0es",
       "code": "SM-1090",
