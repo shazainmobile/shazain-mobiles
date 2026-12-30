@@ -8,8 +8,26 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1099,
+  "nextCode": 1100,
   "items": [
+    {
+      "id": "myaaj87x14ha",
+      "code": "SM-1099",
+      "cat": "acc",
+      "brand": "ALL MOBILES PROTECTORS",
+      "name": "OG GLASS",
+      "price": 150,
+      "oldPrice": 0,
+      "short": "ALL ANDROID&IPHONE   GLASS",
+      "desc": "",
+      "images": [
+        "images/item-myaady2pstq.jpg",
+        "images/all-mobiles-protectors-og-glass-myaaj4u8f0i.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "glass"
+    },
     {
       "id": "myaabs5wyywh",
       "code": "SM-1098",
