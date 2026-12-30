@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1083,
+  "nextCode": 1084,
   "items": [
+    {
+      "id": "mya8mjcc6h92",
+      "code": "SM-1083",
+      "cat": "acc",
+      "brand": "Google Charger",
+      "name": "30watt Adapter with Cable",
+      "price": 1800,
+      "oldPrice": 0,
+      "short": "1st copy",
+      "desc": "Best for google user",
+      "images": [
+        "images/item-mya8licfgiw.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya8kf62rffa",
       "code": "SM-1082",
