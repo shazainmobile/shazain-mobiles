@@ -8,8 +8,26 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1093,
+  "nextCode": 1094,
   "items": [
+    {
+      "id": "myaa0kesxup5",
+      "code": "SM-1093",
+      "cat": "acc",
+      "brand": "SEKINAI FLASH CHARGER",
+      "name": "120Watt USB TO CTYPE With Cable",
+      "price": 1850,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya9x14r2c0.jpg",
+        "images/item-mya9x71e7bp.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya9vy40gjo7",
       "code": "SM-1092",
