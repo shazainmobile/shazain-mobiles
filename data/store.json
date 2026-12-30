@@ -1147,5 +1147,13 @@
       "battery": "100",
       "box": "Complete box"
     }
-  ]
+  ],
+  "banner": {
+    "top": "SPACIAL NEW YEAR OFFER",
+    "big": "SPACIAL OFFER BUYANY MOBILE",
+    "text": "COVER GLASS & BACK PAPER FREE",
+    "goto": "browse",
+    "until": "",
+    "image": ""
+  }
 }
