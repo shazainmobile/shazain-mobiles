@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1082,
+  "nextCode": 1083,
   "items": [
+    {
+      "id": "mya8kf62rffa",
+      "code": "SM-1082",
+      "cat": "acc",
+      "brand": "Apple 2PIN",
+      "name": "20Watt Fast Adapter",
+      "price": 1500,
+      "oldPrice": 0,
+      "short": "1st copy",
+      "desc": "",
+      "images": [
+        "images/item-mya8ji0b02x.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya8i8319q8i",
       "code": "SM-1081",
