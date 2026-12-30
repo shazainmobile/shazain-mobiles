@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1072,
+  "nextCode": 1073,
   "items": [
+    {
+      "id": "mya7frm5znuf",
+      "code": "SM-1072",
+      "cat": "acc",
+      "brand": "RONIN R-2045",
+      "name": "C-TYPE TO IPHONE",
+      "price": 600,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7ei20gxb.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "mya7ctoc0d1x",
       "code": "SM-1071",
