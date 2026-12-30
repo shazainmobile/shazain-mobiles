@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1079,
+  "nextCode": 1080,
   "items": [
+    {
+      "id": "mya85ul6hd19",
+      "code": "SM-1079",
+      "cat": "acc",
+      "brand": "RONIN R-6050",
+      "name": "20Watt fast charger",
+      "price": 1250,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya84zozbtj.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya8404msryx",
       "code": "SM-1078",
