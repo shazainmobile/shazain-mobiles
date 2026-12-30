@@ -8,8 +8,27 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1100,
+  "nextCode": 1101,
   "items": [
+    {
+      "id": "myaan1n8ntna",
+      "code": "SM-1100",
+      "cat": "acc",
+      "brand": "SCREEN PROTECTORS",
+      "name": "BORDERLESS GLASS",
+      "price": 600,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaakund3ss.jpg",
+        "images/item-myaal1e00a1.jpg",
+        "images/item-myaam00rn6v.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "other"
+    },
     {
       "id": "myaaj87x14ha",
       "code": "SM-1099",
