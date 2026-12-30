@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1073,
+  "nextCode": 1074,
   "items": [
+    {
+      "id": "mya7h56m0qqn",
+      "code": "SM-1073",
+      "cat": "acc",
+      "brand": "RONIN R-340",
+      "name": "USB TO C-TYPE",
+      "price": 550,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7ge7ux6c.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "mya7frm5znuf",
       "code": "SM-1072",
