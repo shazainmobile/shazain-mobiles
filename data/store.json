@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1104,
+  "nextCode": 1105,
   "items": [
+    {
+      "id": "myab3wvmx04f",
+      "code": "SM-1104",
+      "cat": "acc",
+      "brand": "SIKENAI SR-05",
+      "name": "USB TO IPHONE",
+      "price": 500,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myab28l1o5s.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "myab002dv4pt",
       "code": "SM-1103",
