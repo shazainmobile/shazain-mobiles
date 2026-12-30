@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1094,
+  "nextCode": 1095,
   "items": [
+    {
+      "id": "myaa3soj34qx",
+      "code": "SM-1094",
+      "cat": "acc",
+      "brand": "SIKENAI CHARGER",
+      "name": "15Watt",
+      "price": 1050,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaa2rdzeiz.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "myaa0kesxup5",
       "code": "SM-1093",
