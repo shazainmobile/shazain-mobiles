@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1095,
+  "nextCode": 1096,
   "items": [
+    {
+      "id": "myaa57qrasld",
+      "code": "SM-1095",
+      "cat": "acc",
+      "brand": "SIKENAI ADAPTER",
+      "name": "20Watt fast charger",
+      "price": 1400,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaa4fjctli.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "myaa3soj34qx",
       "code": "SM-1094",
