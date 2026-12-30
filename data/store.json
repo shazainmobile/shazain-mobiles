@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1102,
+  "nextCode": 1103,
   "items": [
+    {
+      "id": "myaay6ia8a3b",
+      "code": "SM-1102",
+      "cat": "acc",
+      "brand": "SIKENAI SK-01",
+      "name": "USB TO MICRO JECK",
+      "price": 400,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaaw4cwyy0.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "myaarlxkw3w9",
       "code": "SM-1101",
