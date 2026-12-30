@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1092,
+  "nextCode": 1093,
   "items": [
+    {
+      "id": "mya9vy40gjo7",
+      "code": "SM-1092",
+      "cat": "acc",
+      "brand": "SIKENAI GRN-1T-EU",
+      "name": "Charger 18Watt USB TO CTYPE",
+      "price": 999,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya9ufoifb4.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya9s8tci5he",
       "code": "SM-1091",
