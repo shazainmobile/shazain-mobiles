@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1103,
+  "nextCode": 1104,
   "items": [
+    {
+      "id": "myab002dv4pt",
+      "code": "SM-1103",
+      "cat": "acc",
+      "brand": "SIKENAI SR-08",
+      "name": "USB TO C-TYPE",
+      "price": 400,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaaz72j09u.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "myaay6ia8a3b",
       "code": "SM-1102",
