@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1064,
+  "nextCode": 1065,
   "items": [
+    {
+      "id": "mya5mljtir6u",
+      "code": "SM-1064",
+      "cat": "new",
+      "brand": "Infinix",
+      "name": "Note Edge 5G",
+      "price": 97500,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya5m0a07io.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "storage": "8GB / 256GB",
+      "color": "ALL",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "my782ymlqt1i",
       "code": "SM-1063",
