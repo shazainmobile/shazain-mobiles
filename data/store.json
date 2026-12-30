@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1088,
+  "nextCode": 1089,
   "items": [
+    {
+      "id": "mya9dzkybehz",
+      "code": "SM-1088",
+      "cat": "acc",
+      "brand": "SIKENAI TX60",
+      "name": "Bluetooth Earbuds",
+      "price": 3200,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya96e88poh.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "earbuds"
+    },
     {
       "id": "mya93fmz4iix",
       "code": "SM-1087",
