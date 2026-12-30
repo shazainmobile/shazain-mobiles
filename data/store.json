@@ -8,8 +8,29 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1089,
+  "nextCode": 1090,
   "items": [
+    {
+      "id": "mya9m2dc9oqp",
+      "code": "SM-1089",
+      "cat": "acc",
+      "brand": "SMART WATCH",
+      "name": "SMART WATCH WITH 7 STRAPS",
+      "price": 1800,
+      "oldPrice": 0,
+      "short": "Copy Watch but good quality",
+      "desc": "",
+      "images": [
+        "images/item-mya9fr23srj.jpg",
+        "images/item-mya9g2hvl0u.jpg",
+        "images/item-mya9gs38blp.jpg",
+        "images/item-mya9gwtq6zn.jpg",
+        "images/item-mya9hbencq1.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "watch"
+    },
     {
       "id": "mya9dzkybehz",
       "code": "SM-1088",
