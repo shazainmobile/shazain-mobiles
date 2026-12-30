@@ -8,8 +8,28 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1067,
+  "nextCode": 1068,
   "items": [
+    {
+      "id": "mya5six4ub6f",
+      "code": "SM-1067",
+      "cat": "new",
+      "brand": "Samsung",
+      "name": "A18",
+      "price": 109000,
+      "oldPrice": 0,
+      "short": "NON ACTIVE",
+      "desc": "",
+      "images": [
+        "images/item-mya5rtj921i.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "storage": "8GB / 256GB",
+      "color": "ALL",
+      "pta": "approved",
+      "warranty": "1 year official warranty"
+    },
     {
       "id": "mya5p9j0ov2h",
       "code": "SM-1066",
