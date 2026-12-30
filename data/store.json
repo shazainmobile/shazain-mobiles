@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1080,
+  "nextCode": 1081,
   "items": [
+    {
+      "id": "mya8d67oa3n2",
+      "code": "SM-1080",
+      "cat": "acc",
+      "brand": "Samsung",
+      "name": "SAMSUNG 25WATT C-TYPE ADAPTER SUPER FAST",
+      "price": 1200,
+      "oldPrice": 0,
+      "short": "1st COPY ADAPTER BUT PRFORMANCE LIKE ORIGINAL",
+      "desc": "",
+      "images": [
+        "images/item-mya89z0z7dh.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya85ul6hd19",
       "code": "SM-1079",
