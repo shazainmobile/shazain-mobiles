@@ -8,8 +8,33 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1069,
+  "nextCode": 1070,
   "items": [
+    {
+      "id": "mya62ffbjkqf",
+      "code": "SM-1069",
+      "cat": "used",
+      "brand": "OPPO",
+      "name": "RENO 15F 5G",
+      "price": 105000,
+      "oldPrice": 0,
+      "short": "FRESH USED",
+      "desc": "VERY GOOD PRICE",
+      "images": [
+        "images/item-mya60i0v3lf.jpg",
+        "images/item-mya60notbj5.jpg",
+        "images/item-mya60urvucl.jpg",
+        "images/item-mya60yxm1p0.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "storage": "8GB / 256GB",
+      "color": "Blue",
+      "pta": "approved",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Complete box"
+    },
     {
       "id": "mya5yyd8xxyc",
       "code": "SM-1068",
