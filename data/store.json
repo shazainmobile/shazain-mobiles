@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1085,
+  "nextCode": 1086,
   "items": [
+    {
+      "id": "mya8vjoyns13",
+      "code": "SM-1085",
+      "cat": "acc",
+      "brand": "Samsung Adapter",
+      "name": "45 watt Super fast Adapter",
+      "price": 1500,
+      "oldPrice": 0,
+      "short": "1st copy",
+      "desc": "",
+      "images": [
+        "images/item-mya8uz45umd.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya8sgcblzwm",
       "code": "SM-1084",
