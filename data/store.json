@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1078,
+  "nextCode": 1079,
   "items": [
+    {
+      "id": "mya8404msryx",
+      "code": "SM-1078",
+      "cat": "acc",
+      "brand": "RONIN R-615",
+      "name": "ADAPTER WITH CABLE",
+      "price": 1250,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya82vi24go.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya80rfe9znn",
       "code": "SM-1077",
