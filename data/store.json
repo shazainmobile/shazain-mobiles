@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1086,
+  "nextCode": 1087,
   "items": [
+    {
+      "id": "mya8xsrbucdn",
+      "code": "SM-1086",
+      "cat": "acc",
+      "brand": "Samsung",
+      "name": "CToC",
+      "price": 300,
+      "oldPrice": 0,
+      "short": "1st copy",
+      "desc": "",
+      "images": [
+        "images/item-mya8xbomnfz.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "mya8vjoyns13",
       "code": "SM-1085",
