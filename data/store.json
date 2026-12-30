@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1098,
+  "nextCode": 1099,
   "items": [
+    {
+      "id": "myaabs5wyywh",
+      "code": "SM-1098",
+      "cat": "acc",
+      "brand": "SIKENAI MC2",
+      "name": "TYPE C HANDSFREE",
+      "price": 999,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaab8lk90r.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "myaaau3wnyf4",
       "code": "SM-1097",
