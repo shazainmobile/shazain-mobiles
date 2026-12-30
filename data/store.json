@@ -1770,10 +1770,10 @@
       "code": "SM-1016",
       "cat": "used",
       "brand": "Samsung",
-      "name": "S24ULTRA  CPID TEX PID",
-      "price": 190000,
+      "name": "S24ULTRA",
+      "price": 195000,
       "oldPrice": 0,
-      "short": "CPID PTA APPROVE TEX PAID",
+      "short": "CPID  APPROVE TEX PAID",
       "desc": "",
       "images": [
         "images/item-mxxfgcttnz8.jpg",
@@ -1784,9 +1784,9 @@
       "added": "2026-12-21",
       "storage": "12GB / 256GB",
       "color": "SPACIAL ADDITION",
-      "pta": "approved",
+      "pta": "cpid",
       "condition": "10/10",
-      "battery": "100",
+      "battery": "",
       "box": "Complete box"
     },
     {
