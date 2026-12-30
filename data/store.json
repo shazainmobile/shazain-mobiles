@@ -8,8 +8,32 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1107,
+  "nextCode": 1108,
   "items": [
+    {
+      "id": "myade8ejhpk7",
+      "code": "SM-1107",
+      "cat": "used",
+      "brand": "Samsung",
+      "name": "SAMSUNG S24 ULTRA",
+      "price": 195000,
+      "oldPrice": 0,
+      "short": "CPID TEX PAID",
+      "desc": "",
+      "images": [
+        "images/item-myad985y5j6.jpg",
+        "images/item-myad9csj6nl.jpg",
+        "images/item-myad9j6z8h2.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "storage": "12GB / 256GB",
+      "color": "Gray Titanium",
+      "pta": "cpid",
+      "condition": "10/10",
+      "battery": "",
+      "box": "Box and cable"
+    },
     {
       "id": "myab71xk5jaa",
       "code": "SM-1106",
