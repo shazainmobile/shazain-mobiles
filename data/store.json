@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1077,
+  "nextCode": 1078,
   "items": [
+    {
+      "id": "mya80rfe9znn",
+      "code": "SM-1077",
+      "cat": "acc",
+      "brand": "RONIN R-2505",
+      "name": "CAR CHARGER 48WATT",
+      "price": 1400,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7y36hs13.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya7shagvbmf",
       "code": "SM-1076",
