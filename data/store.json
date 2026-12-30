@@ -8,8 +8,26 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1075,
+  "nextCode": 1076,
   "items": [
+    {
+      "id": "mya7ov7gttn9",
+      "code": "SM-1075",
+      "cat": "acc",
+      "brand": "RONIN R-9",
+      "name": "C-TYPE HANDFREE",
+      "price": 1200,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7ltg07up.jpg",
+        "images/item-mya7lxo1l6y.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "earbuds"
+    },
     {
       "id": "mya7k9pywffp",
       "code": "SM-1074",
