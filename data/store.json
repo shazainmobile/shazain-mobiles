@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1106,
+  "nextCode": 1107,
   "items": [
+    {
+      "id": "myab71xk5jaa",
+      "code": "SM-1106",
+      "cat": "acc",
+      "brand": "SIKENAI SR-16",
+      "name": "TYPE C TO TYPE C",
+      "price": 600,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myab6ka6tmo.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "myab5ltt0hhr",
       "code": "SM-1105",
