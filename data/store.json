@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1097,
+  "nextCode": 1098,
   "items": [
+    {
+      "id": "myaaau3wnyf4",
+      "code": "SM-1097",
+      "cat": "acc",
+      "brand": "SIKENAI i7S",
+      "name": "HANDSFREE CTYPE",
+      "price": 900,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaa9gmw400.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "earbuds"
+    },
     {
       "id": "myaa8keocxgs",
       "code": "SM-1096",
