@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1105,
+  "nextCode": 1106,
   "items": [
+    {
+      "id": "myab5ltt0hhr",
+      "code": "SM-1105",
+      "cat": "acc",
+      "brand": "SIKENAI SR-15",
+      "name": "TYPE-C TO IPHONE",
+      "price": 600,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myab4moz8e3.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "myab3wvmx04f",
       "code": "SM-1104",
