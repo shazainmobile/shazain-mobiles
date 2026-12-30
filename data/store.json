@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1087,
+  "nextCode": 1088,
   "items": [
+    {
+      "id": "mya93fmz4iix",
+      "code": "SM-1087",
+      "cat": "acc",
+      "brand": "SIKENAI Dx-10",
+      "name": "20,000 Mah",
+      "price": 5500,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya90latlgj.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "powerbank"
+    },
     {
       "id": "mya8xsrbucdn",
       "code": "SM-1086",
