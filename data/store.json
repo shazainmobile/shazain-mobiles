@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1071,
+  "nextCode": 1072,
   "items": [
+    {
+      "id": "mya7ctoc0d1x",
+      "code": "SM-1071",
+      "cat": "acc",
+      "brand": "RONIN R-2040",
+      "name": "C TO C",
+      "price": 550,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7ahg2l5d.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "mya79dqvxxxk",
       "code": "SM-1070",
