@@ -8,8 +8,26 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1090,
+  "nextCode": 1091,
   "items": [
+    {
+      "id": "mya9o3rnn0es",
+      "code": "SM-1090",
+      "cat": "acc",
+      "brand": "TABLE STAND",
+      "name": "FOLDING STAND",
+      "price": 450,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya9mv74887.jpg",
+        "images/item-mya9n1fy3rx.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "other"
+    },
     {
       "id": "mya9m2dc9oqp",
       "code": "SM-1089",
