@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1101,
+  "nextCode": 1102,
   "items": [
+    {
+      "id": "myaarlxkw3w9",
+      "code": "SM-1101",
+      "cat": "acc",
+      "brand": "PRIVACY PROTECTORS",
+      "name": "FOR ALL IPHONE PRIVACY GLASS",
+      "price": 600,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaaqskrdhd.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "other"
+    },
     {
       "id": "myaan1n8ntna",
       "code": "SM-1100",
