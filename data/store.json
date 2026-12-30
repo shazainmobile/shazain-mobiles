@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1076,
+  "nextCode": 1077,
   "items": [
+    {
+      "id": "mya7shagvbmf",
+      "code": "SM-1076",
+      "cat": "acc",
+      "brand": "RONIN R-9 HANDFREE",
+      "name": "PIN JACK",
+      "price": 700,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7peo9o10.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "earbuds"
+    },
     {
       "id": "mya7ov7gttn9",
       "code": "SM-1075",
