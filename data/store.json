@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1081,
+  "nextCode": 1082,
   "items": [
+    {
+      "id": "mya8i8319q8i",
+      "code": "SM-1081",
+      "cat": "acc",
+      "brand": "Apple 3 PIN",
+      "name": "20Watt Fast charger",
+      "price": 2000,
+      "oldPrice": 0,
+      "short": "1st COPY",
+      "desc": "GOOD PERFORMANCE",
+      "images": [
+        "images/item-mya8duhmqcl.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "charger"
+    },
     {
       "id": "mya8d67oa3n2",
       "code": "SM-1080",
