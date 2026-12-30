@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1074,
+  "nextCode": 1075,
   "items": [
+    {
+      "id": "mya7k9pywffp",
+      "code": "SM-1074",
+      "cat": "acc",
+      "brand": "RONIN R-340",
+      "name": "USB TO ANDRIOD JACK",
+      "price": 500,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-mya7i4wqqjb.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "cable"
+    },
     {
       "id": "mya7h56m0qqn",
       "code": "SM-1073",
