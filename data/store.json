@@ -8,8 +8,25 @@
     "hours": "",
     "notice": ""
   },
-  "nextCode": 1096,
+  "nextCode": 1097,
   "items": [
+    {
+      "id": "myaa8keocxgs",
+      "code": "SM-1096",
+      "cat": "acc",
+      "brand": "SIKENAI MX3",
+      "name": "HANDSFREE",
+      "price": 600,
+      "oldPrice": 0,
+      "short": "",
+      "desc": "",
+      "images": [
+        "images/item-myaa7sp22yn.jpg"
+      ],
+      "status": "available",
+      "added": "2026-12-30",
+      "accType": "earbuds"
+    },
     {
       "id": "myaa57qrasld",
       "code": "SM-1095",
