@@ -703,30 +703,6 @@
       "box": "Complete box"
     },
     {
-      "id": "mya5yyd8xxyc",
-      "code": "SM-1068",
-      "cat": "used",
-      "brand": "Samsung",
-      "name": "A73 5G",
-      "price": 55000,
-      "oldPrice": 0,
-      "short": "FRESH USED GOOD PRICE",
-      "desc": "",
-      "images": [
-        "images/item-mya5wthd6fg.jpg",
-        "images/item-mya5x14zs32.jpg",
-        "images/item-mya5x6ymsb8.jpg"
-      ],
-      "status": "available",
-      "added": "2026-12-30",
-      "storage": "8GB / 256GB",
-      "color": "Green",
-      "pta": "approved",
-      "condition": "9.5/10",
-      "battery": "",
-      "box": "Box and cable"
-    },
-    {
       "id": "mya5six4ub6f",
       "code": "SM-1067",
       "cat": "new",
